@@ -147,6 +147,7 @@ const actions = {
   },
   menu() { actions.selectLevel(level.id); },
   restart: startRun,
+  spin() { if (session.phase === 'playing') pilotInput.spin(); },
   togglePause() {
     if (state.mode === 'preview') {
       state.paused = !state.paused;

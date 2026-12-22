@@ -46,6 +46,14 @@ export function createSimState(course, config) {
       ix: 0,
       iy: 0,
       pitch: 0,
+      roll: 0,
+      yaw: 0,
+      spinAngle: 0,
+      spinTime: 0,
+      spinTurns: 0,
+      spinActive: false,
+      spinHeld: false,
+      spinCooldown: 0,
       power: 0.65,
       flap: 0,
       pulley: 0,
@@ -142,6 +150,23 @@ export function stepSimulation(state, input, dt, ctx) {
   ship.ix += (intent.x - ship.ix) * lean;
   ship.iy += (intent.y - ship.iy) * lean;
   ship.pitch = ship.iy * 14;
+  ship.roll += (-ship.iy * 22 + ship.ix * 8 - ship.roll) * (1 - Math.exp(-dt * 5));
+  ship.yaw += (ship.ix * 5 - ship.yaw) * (1 - Math.exp(-dt * 5));
+  ship.spinCooldown = Math.max(0, ship.spinCooldown - dt);
+  const spinHeld = Boolean(intent.spin);
+  if (spinHeld && !ship.spinHeld && !ship.spinActive && ship.spinCooldown <= 0) {
+    ship.spinActive = true;
+    ship.spinTime = 0;
+    ship.spinCooldown = 1.3;
+  }
+  ship.spinHeld = spinHeld;
+  if (ship.spinActive) {
+    ship.spinTime = Math.min(.85, ship.spinTime + dt);
+    const progress = ship.spinTime / .85;
+    // Continuous angles avoid a 360→0 interpolation jump during rewind.
+    ship.spinAngle = 360 * (ship.spinTurns + progress * progress * (3 - 2 * progress));
+    if (progress >= 1) { ship.spinTurns++; ship.spinActive = false; }
+  }
   ship.power = 0.65 + 0.6 * Math.max(0, ship.ix) - 0.3 * Math.max(0, -ship.ix) + 0.15 * Math.abs(ship.iy) + 0.5 * ship.boost;
   // Roldana na taxa da prévia (0,045 rad por quadro, a 24 quadros/s). Asas e roldana moduladas pelo propulsor.
   ship.flap += dt * FLAP_RATE * (0.85 + 0.35 * ship.power);

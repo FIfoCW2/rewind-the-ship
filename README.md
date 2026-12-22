@@ -4,7 +4,7 @@ Protótipo 2,5D em Three.js: nave libélula articulada, três mundos desérticos
 
 ## Jogar
 
-WASD ou setas: pilotar. Espaço: sonar. Shift: impulso. Após um impacto, R ou giro anti-horário do knob: rebobinar usando uma carga de coração. P/Esc: pausa. M: som. Em telas de toque, use o direcional e o knob; toque na cena para sonar ou segure para acelerar.
+WASD ou setas: pilotar. Espaço: sonar. Shift: impulso. E ou botão ⟳: giro de 360° (visual, sem invulnerabilidade). Após um impacto, R ou giro anti-horário do knob: rebobinar usando uma carga de coração. P/Esc: pausa. M: som. Em telas de toque, use o direcional e o knob; toque na cena para sonar ou segure para acelerar.
 
 Cada coração concede uma carga; o rewind recupera a vida e volta cerca de três segundos. Corações já coletados não reaparecem. Sem carga ou após o prazo de recuperação, a partida termina. Alcance o portal no fim do percurso.
 
@@ -25,3 +25,5 @@ O workflow GitHub Pages testa e compila a cada push em main. Configurar Pages pa
 Três fases selecionáveis: Mar de Dunas, Cânions de Cobre e Templos do Tempo. Ao vencer, Próxima fase continua a expedição. Cada fase começa com uma nova vida e zero cargas. Cenários 3D procedurais com ruínas, fissuras de energia e ampulheta monumental, geometria agrupada, partículas limitadas e apenas o mundo selecionado na memória. As posições de corações, emissores e o padrão aleatório variam por fase. O percurso base mantém os mesmos obstáculos estáticos. A versão nativa ESP32-S3 do projeto ES5 permanece separada.
 
 Diagnóstico opcional: `?stats=1` exibe FPS, chamadas de desenho e triângulos. Parâmetros `level=dunes`, `level=canyons`, `level=temples` e `quality=low|balanced|cinematic`. Os testes verificam a travessia dos três percursos e a preservação dos materiais e articulações após otimização.
+
+A Libélula inclina e gira suavemente nas manobras. O giro de 360° dura 0,85 s, tem intervalo de 1,3 s e fica registrado nos snapshots: o rewind reproduz a rotação ao contrário. Efeitos reduzidos desativa o giro completo e diminui a inclinação.

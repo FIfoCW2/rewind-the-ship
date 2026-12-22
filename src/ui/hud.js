@@ -61,6 +61,7 @@ export function createHud(stage, { config, state, actions, course, level, levels
         <span class="progress-value">0%</span>
       </div>
       <div class="hud-buttons">
+        <button type="button" class="icon-button spin-button" title="Giro 360° (E)" aria-label="Giro 360 graus">⟳</button>
         <button type="button" class="icon-button pause-button" title="Pausar (P)" aria-label="Pausar">II</button>
         <button type="button" class="icon-button sound-button" title="Som (M)" aria-label="Som">♪</button>
         <button type="button" class="icon-button panel-button" title="Painel técnico (H)" aria-label="Painel técnico">⚙</button>
@@ -96,6 +97,7 @@ export function createHud(stage, { config, state, actions, course, level, levels
   const sonarArcs = [...sonarMeter.querySelectorAll('.sonar-arc')];
   const toast = hud.querySelector('.toast');
   const soundButton = hud.querySelector('.sound-button');
+  hud.querySelector('.spin-button').addEventListener('click', () => actions.spin());
   hud.querySelector('.pause-button').addEventListener('click', () => actions.togglePause());
   soundButton.addEventListener('click', () => setSound(actions.toggleSound()));
   hud.querySelector('.panel-button').addEventListener('click', () => document.dispatchEvent(new CustomEvent('rts:panel')));
@@ -124,7 +126,7 @@ export function createHud(stage, { config, state, actions, course, level, levels
       <nav class="level-select" aria-label="Escolher fase">${levels.map(item => `<button type="button" class="level-choice ${item.id === level.id ? 'chosen' : ''}" data-level="${item.id}" aria-pressed="${item.id === level.id}"><b>0${item.number}</b> ${item.name}</button>`).join('')}</nav>
       <button type="button" class="primary start-button">INICIAR EXPEDIÇÃO →</button>
       <ul class="howto">
-        <li><kbd>W A S D</kbd> / setas · pilotar <span>✦</span> <kbd>Shift</kbd> · impulso</li>
+        <li><kbd>W A S D</kbd> / setas · pilotar <span>✦</span> <kbd>Shift</kbd> · impulso <span>✦</span> <kbd>E</kbd> · giro</li>
         <li><kbd>Espaço</kbd> · sonar <span>✦</span> <kbd>R</kbd> / knob · rewind</li>
         <li>Colete corações. Após um impacto, rebobine para recuperar a vida.</li>
         <li class="touch-only">Use o direcional e o knob. Toque na cena para disparar; segure para acelerar.</li>

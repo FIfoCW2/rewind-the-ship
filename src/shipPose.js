@@ -82,7 +82,7 @@ export function applyPreviewPose(ship, preview) {
   const t = preview.time;
   for (const [name, degrees] of Object.entries(preview.wingOffsets)) ship.controls.setWing(name, { flapDegrees: degrees });
   ship.controls.setWings({ flapDegrees: flapAt(t, preview), sweepDegrees: 0, diagonalDegrees: 0, fold: 0 });
-  ship.controls.setAttitude({ pitchDegrees: 0 });
+  ship.controls.setAttitude({ pitchDegrees: 0, rollDegrees: Math.sin(t * .7) * 5, yawDegrees: Math.sin(t * .4) * 3 });
   if (preview.pulleyAuto) preview.pulleyAngle = pulleyAt(t, preview);
   ship.controls.setPulleyRotation(preview.pulleyAngle);
   ship.controls.setHourglass({
@@ -122,7 +122,11 @@ export function applyGamePose(ship, fx, display, panel, cue) {
     diagonalDegrees: diagonal,
     fold: 0.3 * bell
   });
-  ship.controls.setAttitude({ pitchDegrees: s.pitch + cue.shakePitch, rollDegrees: 0 });
+  ship.controls.setAttitude({
+    pitchDegrees: s.pitch + cue.shakePitch,
+    rollDegrees: (s.roll || 0) * (panel.effectsReduced ? .25 : 1) + (panel.effectsReduced ? 0 : s.spinAngle || 0),
+    yawDegrees: (s.yaw || 0) * (panel.effectsReduced ? .25 : 1)
+  });
 
   const base = panel.pulleyAuto ? s.pulley : panel.pulleyAngle;
   if (panel.pulleyAuto) panel.pulleyAngle = wrapAngle(s.pulley);

@@ -61,3 +61,28 @@ assert.deepEqual(after.materials, before.materials, 'preserve triangle count for
 assert.deepEqual(after.parts, before.parts, 'preserve all rig parts');
 assert.ok(after.groups < before.groups * .3, 'reduce ship draw groups by at least 70%');
 console.log(`PASS ship optimization: ${before.groups} → ${after.groups} draw groups, materials and rig parts preserved`);
+
+// The roll is simulation state, so rewind and frame-rate changes preserve it.
+const { snapshotSim, restoreSim } = await import('../src/game/simulation.js');
+function spinSession(fps) {
+  const course = createCourse(layout), config = createGameConfig();
+  const session = createSession({ course, config }); session.start();
+  for (let i = 0; i < fps * 2; i++) session.frame(1 / fps, { x: 0, y: 0, spin: true });
+  assert.equal(session.sim.ship.spinTurns, 1, 'holding E must not repeatedly spin');
+  assert.equal(session.sim.ship.spinAngle, 360);
+  assert.equal(session.sim.ship.invuln, 0, 'a visual roll grants no immunity');
+  session.frame(1 / fps, { x: 0, y: 0, spin: false });
+  for (let i = 0; i < Math.round(fps * .4); i++) session.frame(1 / fps, { x: 0, y: .4, spin: true });
+  const snapshot = snapshotSim(session.sim);
+  assert.ok(snapshot.ship.spinAngle > 360 && snapshot.ship.spinAngle < 720);
+  const angle = snapshot.ship.spinAngle;
+  for (let i = 0; i < fps; i++) session.frame(1 / fps, { x: 0, y: 0, spin: false });
+  assert.equal(session.sim.ship.spinTurns, 2);
+  restoreSim(session.sim, snapshot);
+  assert.equal(session.sim.ship.spinAngle, angle, 'restore the precise angle');
+  assert.ok(session.sim.ship.roll < 0, 'bank into a climbing maneuver');
+  return angle;
+}
+const spinAngles = [30, 60, 120].map(spinSession);
+assert.ok(Math.max(...spinAngles) - Math.min(...spinAngles) < 1e-6, 'roll is frame-rate independent');
+console.log('PASS roll: 360° on press, no repeat/immunity, bank, rewind restore, identical at 30/60/120 fps');

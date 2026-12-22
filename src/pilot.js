@@ -1,4 +1,5 @@
 const CODES = {
+  KeyE: 'spin',
   KeyW: 'up',
   ArrowUp: 'up',
   KeyS: 'down',
@@ -15,6 +16,7 @@ export function createPilotInput() {
   const held = new Set();
   const touch = { x: 0, y: 0, active: false };
   let screenBoost = false;
+  let spinPulse = false;
   const onKeyDown = (event) => {
     if (isTyping(event)) return;
     const slot = CODES[event.code];
@@ -30,6 +32,7 @@ export function createPilotInput() {
     held.clear();
     touch.active = false;
     screenBoost = false;
+    spinPulse = false;
   };
   window.addEventListener('keydown', onKeyDown);
   window.addEventListener('keyup', onKeyUp);
@@ -50,7 +53,9 @@ export function createPilotInput() {
       x /= length;
       y /= length;
     }
-    return { x, y, boost: boosting() };
+    const spin = held.has('spin') || spinPulse;
+    spinPulse = false;
+    return { x, y, boost: boosting(), spin };
   }
 
   function setTouch(x, y) {
@@ -68,6 +73,7 @@ export function createPilotInput() {
   return {
     intent,
     setTouch,
+    spin() { spinPulse = true; },
     releaseTouch,
     setBoost(on) {
       screenBoost = Boolean(on);
