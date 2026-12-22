@@ -1,0 +1,4809 @@
+{
+  "schema_version": 1,
+  "seed": 47,
+  "module_length": 24,
+  "library": "biblioteca-noite-de-vidro.blend",
+  "ship": "libelula-low-poly-master.blend",
+  "camera": {
+    "position": [
+      0,
+      -78,
+      17
+    ],
+    "target": [
+      0,
+      7,
+      8
+    ],
+    "lens": 43
+  },
+  "layers": {
+    "foreground": {
+      "name": "01 • PRIMEIRO PLANO",
+      "purpose": "Silhuetas próximas, sem colisão"
+    },
+    "game": {
+      "name": "02 • CORREDOR DE VOO",
+      "purpose": "Plano de jogo em Y=0; metadados de colisão"
+    },
+    "middle": {
+      "name": "03 • CAMADA INTERMEDIARIA",
+      "purpose": "Arcos, cristais e torres decorativas"
+    },
+    "far": {
+      "name": "04 • DUNAS DISTANTES",
+      "purpose": "Montanhas e monólitos"
+    },
+    "sky": {
+      "name": "05 • CEU E TEMPESTADE",
+      "purpose": "Luas, nuvens e descargas distantes"
+    }
+  },
+  "instances": [
+    {
+      "id": "DUNE_24_B_000",
+      "asset": "DUNE_24_B",
+      "layer": "foreground",
+      "position": [
+        -60,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 0
+    },
+    {
+      "id": "DUNE_24_A_001",
+      "asset": "DUNE_24_A",
+      "layer": "game",
+      "position": [
+        -60,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 0
+    },
+    {
+      "id": "DUNE_24_B_002",
+      "asset": "DUNE_24_B",
+      "layer": "middle",
+      "position": [
+        -60,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 0
+    },
+    {
+      "id": "DUNE_24_C_003",
+      "asset": "DUNE_24_C",
+      "layer": "far",
+      "position": [
+        -60,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 0
+    },
+    {
+      "id": "HORIZON_48_004",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        -96.0,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.7264202429332562
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_005",
+      "asset": "BASALT_LARGE",
+      "layer": "middle",
+      "position": [
+        -61.87836310946096,
+        22.09955491939527,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -4.073369630192662
+      ],
+      "scale": [
+        0.9531738613099247,
+        1,
+        0.48026113617020527
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_007",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        -59.15962006029156,
+        13.504422671305145,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -8.09859143844057
+      ],
+      "scale": [
+        0.8544322605580827,
+        0.8,
+        0.7270272833934409
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_008",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        -52,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.523269597544914
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_009",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        -50,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_010",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        -65,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -8.455073188742553
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "DUNE_RIDGE_24_011",
+      "asset": "DUNE_RIDGE_24",
+      "layer": "foreground",
+      "position": [
+        -52,
+        -28,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.4,
+        1.5,
+        0.7
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_5_012",
+      "asset": "CRYSTAL_CLUSTER_5",
+      "layer": "foreground",
+      "position": [
+        -55,
+        -17,
+        -0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -20
+      ],
+      "scale": [
+        1,
+        1,
+        1.3788818070368796
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_013",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        -60,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_014",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        -48,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "ELECTRIC_ARC_12_015",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "far",
+      "position": [
+        -60,
+        43,
+        5.12
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 0
+    },
+    {
+      "id": "DUNE_24_A_016",
+      "asset": "DUNE_24_A",
+      "layer": "foreground",
+      "position": [
+        -36,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 1
+    },
+    {
+      "id": "DUNE_24_C_017",
+      "asset": "DUNE_24_C",
+      "layer": "game",
+      "position": [
+        -36,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 1
+    },
+    {
+      "id": "DUNE_24_B_018",
+      "asset": "DUNE_24_B",
+      "layer": "middle",
+      "position": [
+        -36,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 1
+    },
+    {
+      "id": "DUNE_24_C_019",
+      "asset": "DUNE_24_C",
+      "layer": "far",
+      "position": [
+        -36,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 1
+    },
+    {
+      "id": "HORIZON_48_020",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        -57.6,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.8328586155609855
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_022",
+      "asset": "BASALT_LARGE",
+      "layer": "far",
+      "position": [
+        -31.02055389265415,
+        54.282231397956586,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -5.821065415328086
+      ],
+      "scale": [
+        0.9005352578174498,
+        1,
+        0.6790528541589707
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_023",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        -35.277689720438836,
+        9.517007131744862,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        12.810416824938713
+      ],
+      "scale": [
+        0.7419638152597496,
+        0.8,
+        0.8524446762411528
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_024",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        -28,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.8456255893026212
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_025",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        -26,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_026",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        -41,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -16.88676529927691
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_ARCH_027",
+      "asset": "BASALT_ARCH",
+      "layer": "middle",
+      "position": [
+        -24,
+        18,
+        -2.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -5
+      ],
+      "scale": [
+        0.75,
+        0.9,
+        0.8
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "DUNE_24_C_031",
+      "asset": "DUNE_24_C",
+      "layer": "foreground",
+      "position": [
+        -12,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 2
+    },
+    {
+      "id": "DUNE_24_A_032",
+      "asset": "DUNE_24_A",
+      "layer": "game",
+      "position": [
+        -12,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 2
+    },
+    {
+      "id": "DUNE_24_B_033",
+      "asset": "DUNE_24_B",
+      "layer": "middle",
+      "position": [
+        -12,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 2
+    },
+    {
+      "id": "DUNE_24_C_034",
+      "asset": "DUNE_24_C",
+      "layer": "far",
+      "position": [
+        -12,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 2
+    },
+    {
+      "id": "HORIZON_48_035",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        -19.200000000000003,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.6806373018552276
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_037",
+      "asset": "BASALT_LARGE",
+      "layer": "far",
+      "position": [
+        -13.716680955944861,
+        58.523069503313884,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -5.226106099693574
+      ],
+      "scale": [
+        1.0355514316334276,
+        1,
+        0.8024908114332163
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_038",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        -3.9966126148119656,
+        11.116394406539856,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        10.242976965103956
+      ],
+      "scale": [
+        0.5494216581646739,
+        0.8,
+        0.5455742675882792
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_039",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        -4,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.3798672667547969
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_040",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        -2,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_041",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        -17,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -14.811677204514947
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "DUNE_RIDGE_24_042",
+      "asset": "DUNE_RIDGE_24",
+      "layer": "foreground",
+      "position": [
+        -4,
+        -28,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.4,
+        1.5,
+        0.7
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_5_043",
+      "asset": "CRYSTAL_CLUSTER_5",
+      "layer": "foreground",
+      "position": [
+        -7,
+        -17,
+        -2.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -20
+      ],
+      "scale": [
+        1,
+        1,
+        0.9013200357147486
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "DUNE_24_C_047",
+      "asset": "DUNE_24_C",
+      "layer": "foreground",
+      "position": [
+        12,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 3
+    },
+    {
+      "id": "DUNE_24_A_048",
+      "asset": "DUNE_24_A",
+      "layer": "game",
+      "position": [
+        12,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 3
+    },
+    {
+      "id": "DUNE_24_B_049",
+      "asset": "DUNE_24_B",
+      "layer": "middle",
+      "position": [
+        12,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 3
+    },
+    {
+      "id": "DUNE_24_A_050",
+      "asset": "DUNE_24_A",
+      "layer": "far",
+      "position": [
+        12,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 3
+    },
+    {
+      "id": "HORIZON_48_051",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        19.200000000000003,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.9664130234903432
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_052",
+      "asset": "BASALT_LARGE",
+      "layer": "middle",
+      "position": [
+        12.5639115238628,
+        24.434656963436012,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        15.63281402830544
+      ],
+      "scale": [
+        0.6744983022447248,
+        1,
+        0.6191005803509616
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_053",
+      "asset": "BASALT_LARGE",
+      "layer": "far",
+      "position": [
+        12.56237451522143,
+        60.25868736516658,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -23.34091789730246
+      ],
+      "scale": [
+        0.9920516277031656,
+        1,
+        1.0221613537430227
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_054",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        7.770241932462755,
+        11.865750578431832,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -0.8456991804192775
+      ],
+      "scale": [
+        0.6826348943607313,
+        0.8,
+        0.7696440992042263
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_055",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        20,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.7081858339780869
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_056",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        22,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_057",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        7,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        17.908556141750957
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_058",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        12,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_059",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        24,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "ELECTRIC_ARC_12_060",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "far",
+      "position": [
+        12,
+        43,
+        5.12
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 3
+    },
+    {
+      "id": "DUNE_24_B_061",
+      "asset": "DUNE_24_B",
+      "layer": "foreground",
+      "position": [
+        36,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 4
+    },
+    {
+      "id": "DUNE_24_A_062",
+      "asset": "DUNE_24_A",
+      "layer": "game",
+      "position": [
+        36,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 4
+    },
+    {
+      "id": "DUNE_24_C_063",
+      "asset": "DUNE_24_C",
+      "layer": "middle",
+      "position": [
+        36,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 4
+    },
+    {
+      "id": "DUNE_24_A_064",
+      "asset": "DUNE_24_A",
+      "layer": "far",
+      "position": [
+        36,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 4
+    },
+    {
+      "id": "HORIZON_48_065",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        57.6,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.6161709504754378
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_067",
+      "asset": "BASALT_LARGE",
+      "layer": "far",
+      "position": [
+        32.3841174359211,
+        54.78734178165554,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        1.3700572372826336
+      ],
+      "scale": [
+        1.2573775500550348,
+        1,
+        0.8067411188777832
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_068",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        28.945532700446044,
+        10.663523986955816,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -3.922542925017714
+      ],
+      "scale": [
+        0.743681415580728,
+        0.8,
+        0.6656280161951915
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_069",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        44,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.2642477828391283
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_070",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        46,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_071",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        31,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -21.57369501239991
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "DUNE_RIDGE_24_072",
+      "asset": "DUNE_RIDGE_24",
+      "layer": "foreground",
+      "position": [
+        44,
+        -28,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.4,
+        1.5,
+        0.7
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_5_073",
+      "asset": "CRYSTAL_CLUSTER_5",
+      "layer": "foreground",
+      "position": [
+        41,
+        -17,
+        -0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -20
+      ],
+      "scale": [
+        1,
+        1,
+        1.2695726041185038
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_ARCH_074",
+      "asset": "BASALT_ARCH",
+      "layer": "middle",
+      "position": [
+        48,
+        18,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -5
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_075",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        36,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_076",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        48,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "ELECTRIC_ARC_12_077",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "far",
+      "position": [
+        36,
+        43,
+        5.12
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 4
+    },
+    {
+      "id": "DUNE_24_B_078",
+      "asset": "DUNE_24_B",
+      "layer": "foreground",
+      "position": [
+        60,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 5
+    },
+    {
+      "id": "DUNE_24_A_079",
+      "asset": "DUNE_24_A",
+      "layer": "game",
+      "position": [
+        60,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 5
+    },
+    {
+      "id": "DUNE_24_B_080",
+      "asset": "DUNE_24_B",
+      "layer": "middle",
+      "position": [
+        60,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 5
+    },
+    {
+      "id": "DUNE_24_C_081",
+      "asset": "DUNE_24_C",
+      "layer": "far",
+      "position": [
+        60,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 5
+    },
+    {
+      "id": "HORIZON_48_082",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        96.0,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.7263839256870785
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_083",
+      "asset": "BASALT_LARGE",
+      "layer": "middle",
+      "position": [
+        60.808043898044886,
+        23.560280327430092,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        2.172214291372377
+      ],
+      "scale": [
+        0.7576100472524436,
+        1,
+        0.5479752525631091
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_085",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        51.399852198322094,
+        9.816369819070042,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        3.3795495844962566
+      ],
+      "scale": [
+        0.845662356514745,
+        0.8,
+        0.6230662084791599
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_086",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        68,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.7340161169684478
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_087",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        70,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_088",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        55,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -20.927712522479183
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_089",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        60,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_090",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        72,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "ELECTRIC_ARC_12_091",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "far",
+      "position": [
+        60,
+        43,
+        5.12
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 5
+    },
+    {
+      "id": "DUNE_24_C_092",
+      "asset": "DUNE_24_C",
+      "layer": "foreground",
+      "position": [
+        84,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 6
+    },
+    {
+      "id": "DUNE_24_B_093",
+      "asset": "DUNE_24_B",
+      "layer": "game",
+      "position": [
+        84,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 6
+    },
+    {
+      "id": "DUNE_24_C_094",
+      "asset": "DUNE_24_C",
+      "layer": "middle",
+      "position": [
+        84,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 6
+    },
+    {
+      "id": "DUNE_24_C_095",
+      "asset": "DUNE_24_C",
+      "layer": "far",
+      "position": [
+        84,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 6
+    },
+    {
+      "id": "HORIZON_48_096",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        134.4,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.556719940462309
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_097",
+      "asset": "BASALT_LARGE",
+      "layer": "middle",
+      "position": [
+        83.89504769528351,
+        22.452173891793635,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -7.312866707664682
+      ],
+      "scale": [
+        1.457912855618713,
+        1,
+        0.7103225761122723
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_098",
+      "asset": "BASALT_LARGE",
+      "layer": "far",
+      "position": [
+        81.63374747910984,
+        60.75433354137688,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        23.541540096653733
+      ],
+      "scale": [
+        1.0403296212695143,
+        1,
+        0.5412351556065206
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_099",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        77.10719515576449,
+        10.767588003856808,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -1.9625122525526724
+      ],
+      "scale": [
+        0.8040857158913827,
+        0.8,
+        0.8294660598572425
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_100",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        92,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.5639298150101686
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_101",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        94,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_102",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        79,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        15.804855808460061
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "DUNE_RIDGE_24_103",
+      "asset": "DUNE_RIDGE_24",
+      "layer": "foreground",
+      "position": [
+        92,
+        -28,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.4,
+        1.5,
+        0.7
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_5_104",
+      "asset": "CRYSTAL_CLUSTER_5",
+      "layer": "foreground",
+      "position": [
+        89,
+        -17,
+        -0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -20
+      ],
+      "scale": [
+        1,
+        1,
+        0.9330957538694743
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_105",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        84,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_106",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        96,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "ELECTRIC_ARC_12_107",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "far",
+      "position": [
+        84,
+        43,
+        5.12
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 6
+    },
+    {
+      "id": "DUNE_24_B_108",
+      "asset": "DUNE_24_B",
+      "layer": "foreground",
+      "position": [
+        108,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 7
+    },
+    {
+      "id": "DUNE_24_C_109",
+      "asset": "DUNE_24_C",
+      "layer": "game",
+      "position": [
+        108,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 7
+    },
+    {
+      "id": "DUNE_24_B_110",
+      "asset": "DUNE_24_B",
+      "layer": "middle",
+      "position": [
+        108,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 7
+    },
+    {
+      "id": "DUNE_24_C_111",
+      "asset": "DUNE_24_C",
+      "layer": "far",
+      "position": [
+        108,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 7
+    },
+    {
+      "id": "HORIZON_48_112",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        172.8,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.5719284803308784
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_113",
+      "asset": "BASALT_LARGE",
+      "layer": "middle",
+      "position": [
+        104.94143632222912,
+        24.370011766619065,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -20.090709376731365
+      ],
+      "scale": [
+        0.7502258696876837,
+        1,
+        0.46895182371451694
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_115",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        115.53687979599917,
+        13.778334806570353,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -13.77341446910697
+      ],
+      "scale": [
+        0.5351784249458171,
+        0.8,
+        0.7718399414034327
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_116",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        116,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.2632615904677884
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_117",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        118,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_118",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        103,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -1.0390178634062188
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_ARCH_119",
+      "asset": "BASALT_ARCH",
+      "layer": "middle",
+      "position": [
+        120,
+        18,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -5
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_120",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        108,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_121",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        120,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "ELECTRIC_ARC_12_122",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "far",
+      "position": [
+        108,
+        43,
+        5.12
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 7
+    },
+    {
+      "id": "DUNE_24_A_123",
+      "asset": "DUNE_24_A",
+      "layer": "foreground",
+      "position": [
+        132,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 8
+    },
+    {
+      "id": "DUNE_24_C_124",
+      "asset": "DUNE_24_C",
+      "layer": "game",
+      "position": [
+        132,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 8
+    },
+    {
+      "id": "DUNE_24_A_125",
+      "asset": "DUNE_24_A",
+      "layer": "middle",
+      "position": [
+        132,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 8
+    },
+    {
+      "id": "DUNE_24_C_126",
+      "asset": "DUNE_24_C",
+      "layer": "far",
+      "position": [
+        132,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 8
+    },
+    {
+      "id": "HORIZON_48_127",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        211.20000000000002,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.8426228301111485
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_128",
+      "asset": "BASALT_LARGE",
+      "layer": "middle",
+      "position": [
+        133.18700529432164,
+        22.29725347425536,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -4.395210083578409
+      ],
+      "scale": [
+        1.3117078298759932,
+        1,
+        0.8121999994663366
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_130",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        132.22305234196946,
+        9.829984057176688,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -4.196325424814244
+      ],
+      "scale": [
+        0.8789788048695032,
+        0.8,
+        0.7155966604836059
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_131",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        140,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.1087990240469479
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_132",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        142,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_133",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        127,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        25.987374675205544
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "DUNE_RIDGE_24_134",
+      "asset": "DUNE_RIDGE_24",
+      "layer": "foreground",
+      "position": [
+        140,
+        -28,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.4,
+        1.5,
+        0.7
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_5_135",
+      "asset": "CRYSTAL_CLUSTER_5",
+      "layer": "foreground",
+      "position": [
+        137,
+        -17,
+        -0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -20
+      ],
+      "scale": [
+        1,
+        1,
+        1.3274162077249043
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_136",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        132,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_137",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        144,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "ELECTRIC_ARC_12_138",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "far",
+      "position": [
+        132,
+        43,
+        5.12
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 8
+    },
+    {
+      "id": "DUNE_24_C_139",
+      "asset": "DUNE_24_C",
+      "layer": "foreground",
+      "position": [
+        156,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 9
+    },
+    {
+      "id": "DUNE_24_B_140",
+      "asset": "DUNE_24_B",
+      "layer": "game",
+      "position": [
+        156,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 9
+    },
+    {
+      "id": "DUNE_24_B_141",
+      "asset": "DUNE_24_B",
+      "layer": "middle",
+      "position": [
+        156,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 9
+    },
+    {
+      "id": "DUNE_24_A_142",
+      "asset": "DUNE_24_A",
+      "layer": "far",
+      "position": [
+        156,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 9
+    },
+    {
+      "id": "HORIZON_48_143",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        249.60000000000002,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.6791504481076397
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_145",
+      "asset": "BASALT_LARGE",
+      "layer": "far",
+      "position": [
+        152.51048822388066,
+        60.8083626426055,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -2.7377434316856473
+      ],
+      "scale": [
+        1.3388765516578316,
+        1,
+        1.045957619789614
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_146",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        160.962651609839,
+        9.904712521946546,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -0.6090033798034433
+      ],
+      "scale": [
+        0.7535222658861205,
+        0.8,
+        0.562110655249019
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_147",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        164,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.0275236772205152
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_148",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        166,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_149",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        151,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        21.97035601320981
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_150",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        156,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_151",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        168,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "ELECTRIC_ARC_12_152",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "far",
+      "position": [
+        156,
+        43,
+        5.12
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 9
+    },
+    {
+      "id": "DUNE_24_C_153",
+      "asset": "DUNE_24_C",
+      "layer": "foreground",
+      "position": [
+        180,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 10
+    },
+    {
+      "id": "DUNE_24_B_154",
+      "asset": "DUNE_24_B",
+      "layer": "game",
+      "position": [
+        180,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 10
+    },
+    {
+      "id": "DUNE_24_C_155",
+      "asset": "DUNE_24_C",
+      "layer": "middle",
+      "position": [
+        180,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 10
+    },
+    {
+      "id": "DUNE_24_B_156",
+      "asset": "DUNE_24_B",
+      "layer": "far",
+      "position": [
+        180,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 10
+    },
+    {
+      "id": "HORIZON_48_157",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        288.0,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.6537525823462071
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_158",
+      "asset": "BASALT_LARGE",
+      "layer": "middle",
+      "position": [
+        177.6369004658325,
+        25.467180500611537,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        22.770569933395052
+      ],
+      "scale": [
+        0.9807789199277062,
+        1,
+        0.7622240996774514
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_160",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        186.721183335988,
+        13.135002611652954,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        2.845236291702907
+      ],
+      "scale": [
+        0.8613248144654516,
+        0.8,
+        0.7357210656904698
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_161",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        188,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.6240093329361978
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_162",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        190,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_163",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        175,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -2.290435008563964
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "DUNE_RIDGE_24_164",
+      "asset": "DUNE_RIDGE_24",
+      "layer": "foreground",
+      "position": [
+        188,
+        -28,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.4,
+        1.5,
+        0.7
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_5_165",
+      "asset": "CRYSTAL_CLUSTER_5",
+      "layer": "foreground",
+      "position": [
+        185,
+        -17,
+        -0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -20
+      ],
+      "scale": [
+        1,
+        1,
+        1.1791567786764363
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_ARCH_166",
+      "asset": "BASALT_ARCH",
+      "layer": "middle",
+      "position": [
+        192,
+        18,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -5
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_167",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        180,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_168",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        192,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "ELECTRIC_ARC_12_169",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "far",
+      "position": [
+        180,
+        43,
+        5.12
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 10
+    },
+    {
+      "id": "DUNE_24_C_170",
+      "asset": "DUNE_24_C",
+      "layer": "foreground",
+      "position": [
+        204,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 11
+    },
+    {
+      "id": "DUNE_24_C_171",
+      "asset": "DUNE_24_C",
+      "layer": "game",
+      "position": [
+        204,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 11
+    },
+    {
+      "id": "DUNE_24_B_172",
+      "asset": "DUNE_24_B",
+      "layer": "middle",
+      "position": [
+        204,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 11
+    },
+    {
+      "id": "DUNE_24_A_173",
+      "asset": "DUNE_24_A",
+      "layer": "far",
+      "position": [
+        204,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 11
+    },
+    {
+      "id": "HORIZON_48_174",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        326.40000000000003,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.602643557480786
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_175",
+      "asset": "BASALT_LARGE",
+      "layer": "middle",
+      "position": [
+        209.14932195974546,
+        22.991048579092777,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -1.9138506889676172
+      ],
+      "scale": [
+        1.0364588839554592,
+        1,
+        0.4922171195490601
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_176",
+      "asset": "BASALT_LARGE",
+      "layer": "far",
+      "position": [
+        209.16768520456,
+        57.18314474847699,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        3.009585436103073
+      ],
+      "scale": [
+        1.1620008351294784,
+        1,
+        0.913954642433267
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_177",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        195.01358155100536,
+        10.995965677880823,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -11.325471212436046
+      ],
+      "scale": [
+        0.6548057141408268,
+        0.8,
+        0.6492801360208518
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_178",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        212,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.400482685134615
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_179",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        214,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_180",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        199,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -24.83779201380955
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_181",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        204,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_182",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        216,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "ELECTRIC_ARC_12_183",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "far",
+      "position": [
+        204,
+        43,
+        5.12
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 11
+    },
+    {
+      "id": "DUNE_24_B_184",
+      "asset": "DUNE_24_B",
+      "layer": "foreground",
+      "position": [
+        228,
+        -17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.0
+      ],
+      "role": "decorativo",
+      "module": 12
+    },
+    {
+      "id": "DUNE_24_B_185",
+      "asset": "DUNE_24_B",
+      "layer": "game",
+      "position": [
+        228,
+        1,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        0.45
+      ],
+      "role": "decorativo",
+      "module": 12
+    },
+    {
+      "id": "DUNE_24_C_186",
+      "asset": "DUNE_24_C",
+      "layer": "middle",
+      "position": [
+        228,
+        17,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.25,
+        1.35
+      ],
+      "role": "decorativo",
+      "module": 12
+    },
+    {
+      "id": "DUNE_24_A_187",
+      "asset": "DUNE_24_A",
+      "layer": "far",
+      "position": [
+        228,
+        40,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.6,
+        2.4
+      ],
+      "role": "decorativo",
+      "module": 12
+    },
+    {
+      "id": "HORIZON_48_188",
+      "asset": "HORIZON_48",
+      "layer": "far",
+      "position": [
+        364.8,
+        91,
+        -4.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.6,
+        0.9076212940429581
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_LARGE_190",
+      "asset": "BASALT_LARGE",
+      "layer": "far",
+      "position": [
+        228.29420886984207,
+        56.61917695001237,
+        -0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -5.144158434957436
+      ],
+      "scale": [
+        1.2740381927941433,
+        1,
+        0.5764272440252314
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3_191",
+      "asset": "CRYSTAL_CLUSTER_3",
+      "layer": "middle",
+      "position": [
+        220.34261863220658,
+        13.690689074072235,
+        -0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        4.4791026647783205
+      ],
+      "scale": [
+        0.8872436636643778,
+        0.8,
+        0.6332242120800547
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT_192",
+      "asset": "MONOLITH_FRAGMENT",
+      "layer": "far",
+      "position": [
+        236,
+        52,
+        -1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.2,
+        1.2524960896779693
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "AMBER_POOL_193",
+      "asset": "AMBER_POOL",
+      "layer": "game",
+      "position": [
+        238,
+        1,
+        -2.28
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "role": "refugio"
+    },
+    {
+      "id": "BASALT_FRAGMENT_194",
+      "asset": "BASALT_FRAGMENT",
+      "layer": "foreground",
+      "position": [
+        223,
+        -13,
+        -1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        17.460302699126032
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "DUNE_RIDGE_24_195",
+      "asset": "DUNE_RIDGE_24",
+      "layer": "foreground",
+      "position": [
+        236,
+        -28,
+        -2.42
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.4,
+        1.5,
+        0.7
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_5_196",
+      "asset": "CRYSTAL_CLUSTER_5",
+      "layer": "foreground",
+      "position": [
+        233,
+        -17,
+        -0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -20
+      ],
+      "scale": [
+        1,
+        1,
+        0.9463547384632984
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_197",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        228,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_198",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "far",
+      "position": [
+        240,
+        43,
+        -1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "ELECTRIC_ARC_12_199",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "far",
+      "position": [
+        228,
+        43,
+        5.12
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 12
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_5_200",
+      "asset": "CRYSTAL_CLUSTER_5",
+      "layer": "foreground",
+      "position": [
+        -30,
+        -18,
+        -0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        20
+      ],
+      "scale": [
+        1.5,
+        1.3,
+        1.7
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_5_201",
+      "asset": "CRYSTAL_CLUSTER_5",
+      "layer": "foreground",
+      "position": [
+        29,
+        -18,
+        -0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -10
+      ],
+      "scale": [
+        1.45,
+        1.3,
+        1.5
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "BASALT_ARCH_202",
+      "asset": "BASALT_ARCH",
+      "layer": "middle",
+      "position": [
+        18,
+        13,
+        -0.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -8
+      ],
+      "scale": [
+        1.65,
+        1.4,
+        1.5
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_TILTED_203",
+      "asset": "MONOLITH_TILTED",
+      "layer": "far",
+      "position": [
+        29,
+        76,
+        -1.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -3
+      ],
+      "scale": [
+        1.15,
+        1.1,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MONOLITH_TILTED_204",
+      "asset": "MONOLITH_TILTED",
+      "layer": "far",
+      "position": [
+        150,
+        87,
+        -1.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        12
+      ],
+      "scale": [
+        1.15,
+        1.1,
+        1.1
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "CONDUCTOR_PYLON_205",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "game",
+      "position": [
+        18,
+        2,
+        -0.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.75
+      ],
+      "role": "obstaculo",
+      "collider": {
+        "center": [
+          18,
+          2,
+          2.5
+        ],
+        "size": [
+          1.5,
+          2,
+          6.2
+        ],
+        "type": "solid"
+      }
+    },
+    {
+      "id": "CONDUCTOR_PYLON_206",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "game",
+      "position": [
+        34,
+        2,
+        -0.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.75
+      ],
+      "role": "obstaculo",
+      "collider": {
+        "center": [
+          34,
+          2,
+          2.5
+        ],
+        "size": [
+          1.5,
+          2,
+          6.2
+        ],
+        "type": "solid"
+      }
+    },
+    {
+      "id": "ELECTRIC_ARC_12_207",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "game",
+      "position": [
+        18,
+        2,
+        6.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3333333333333333,
+        1,
+        0.7
+      ],
+      "role": "perigo_temporizado",
+      "electrical": true,
+      "phase": 3.0,
+      "collider": {
+        "center": [
+          26,
+          2,
+          6.2
+        ],
+        "size": [
+          16,
+          1,
+          0.55
+        ],
+        "type": "timed_hazard"
+      }
+    },
+    {
+      "id": "CONDUCTOR_PYLON_208",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "game",
+      "position": [
+        78,
+        2,
+        -0.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.75
+      ],
+      "role": "obstaculo",
+      "collider": {
+        "center": [
+          78,
+          2,
+          2.5
+        ],
+        "size": [
+          1.5,
+          2,
+          6.2
+        ],
+        "type": "solid"
+      }
+    },
+    {
+      "id": "CONDUCTOR_PYLON_209",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "game",
+      "position": [
+        94,
+        2,
+        -0.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.75
+      ],
+      "role": "obstaculo",
+      "collider": {
+        "center": [
+          94,
+          2,
+          2.5
+        ],
+        "size": [
+          1.5,
+          2,
+          6.2
+        ],
+        "type": "solid"
+      }
+    },
+    {
+      "id": "ELECTRIC_ARC_12_210",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "game",
+      "position": [
+        78,
+        2,
+        6.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3333333333333333,
+        1,
+        0.7
+      ],
+      "role": "perigo_temporizado",
+      "electrical": true,
+      "phase": 13.0,
+      "collider": {
+        "center": [
+          86,
+          2,
+          6.2
+        ],
+        "size": [
+          16,
+          1,
+          0.55
+        ],
+        "type": "timed_hazard"
+      }
+    },
+    {
+      "id": "CONDUCTOR_PYLON_211",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "game",
+      "position": [
+        138,
+        2,
+        -0.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.75
+      ],
+      "role": "obstaculo",
+      "collider": {
+        "center": [
+          138,
+          2,
+          2.5
+        ],
+        "size": [
+          1.5,
+          2,
+          6.2
+        ],
+        "type": "solid"
+      }
+    },
+    {
+      "id": "CONDUCTOR_PYLON_212",
+      "asset": "CONDUCTOR_PYLON",
+      "layer": "game",
+      "position": [
+        154,
+        2,
+        -0.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.75
+      ],
+      "role": "obstaculo",
+      "collider": {
+        "center": [
+          154,
+          2,
+          2.5
+        ],
+        "size": [
+          1.5,
+          2,
+          6.2
+        ],
+        "type": "solid"
+      }
+    },
+    {
+      "id": "ELECTRIC_ARC_12_213",
+      "asset": "ELECTRIC_ARC_12",
+      "layer": "game",
+      "position": [
+        138,
+        2,
+        6.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3333333333333333,
+        1,
+        0.7
+      ],
+      "role": "perigo_temporizado",
+      "electrical": true,
+      "phase": 23.0,
+      "collider": {
+        "center": [
+          146,
+          2,
+          6.2
+        ],
+        "size": [
+          16,
+          1,
+          0.55
+        ],
+        "type": "timed_hazard"
+      }
+    },
+    {
+      "id": "MOON_LARGE_214",
+      "asset": "MOON_LARGE",
+      "layer": "sky",
+      "position": [
+        -46,
+        123,
+        23
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        12,
+        12,
+        12
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "MOON_SMALL_215",
+      "asset": "MOON_SMALL",
+      "layer": "sky",
+      "position": [
+        -9,
+        135,
+        34
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        4.2,
+        4.2,
+        4.2
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "STORM_CLOUD_216",
+      "asset": "STORM_CLOUD",
+      "layer": "sky",
+      "position": [
+        65,
+        125,
+        28.639460953748205
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -2.1090655588054563
+      ],
+      "scale": [
+        1.6,
+        2,
+        1.3
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "LIGHTNING_VERTICAL_217",
+      "asset": "LIGHTNING_VERTICAL",
+      "layer": "sky",
+      "position": [
+        63,
+        112,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1,
+        2.1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 0
+    },
+    {
+      "id": "STORM_CLOUD_218",
+      "asset": "STORM_CLOUD",
+      "layer": "sky",
+      "position": [
+        81,
+        125,
+        28.953294433473598
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        2.0310356057046093
+      ],
+      "scale": [
+        1.6,
+        2,
+        1.3
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "LIGHTNING_VERTICAL_219",
+      "asset": "LIGHTNING_VERTICAL",
+      "layer": "sky",
+      "position": [
+        77,
+        112,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1,
+        2.1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 2
+    },
+    {
+      "id": "STORM_CLOUD_220",
+      "asset": "STORM_CLOUD",
+      "layer": "sky",
+      "position": [
+        97,
+        125,
+        23.189570722943714
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -5.784354879290207
+      ],
+      "scale": [
+        1.6,
+        2,
+        1.3
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "LIGHTNING_VERTICAL_221",
+      "asset": "LIGHTNING_VERTICAL",
+      "layer": "sky",
+      "position": [
+        91,
+        112,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1,
+        2.1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 4
+    },
+    {
+      "id": "STORM_CLOUD_222",
+      "asset": "STORM_CLOUD",
+      "layer": "sky",
+      "position": [
+        113,
+        125,
+        20.09215048372156
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        7.159125918725895
+      ],
+      "scale": [
+        1.6,
+        2,
+        1.3
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "LIGHTNING_VERTICAL_223",
+      "asset": "LIGHTNING_VERTICAL",
+      "layer": "sky",
+      "position": [
+        105,
+        112,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1,
+        2.1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 6
+    },
+    {
+      "id": "STORM_CLOUD_224",
+      "asset": "STORM_CLOUD",
+      "layer": "sky",
+      "position": [
+        129,
+        125,
+        28.6313771581567
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0.0013154157327015525
+      ],
+      "scale": [
+        1.6,
+        2,
+        1.3
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "LIGHTNING_VERTICAL_225",
+      "asset": "LIGHTNING_VERTICAL",
+      "layer": "sky",
+      "position": [
+        119,
+        112,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1,
+        2.1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 8
+    },
+    {
+      "id": "STORM_CLOUD_226",
+      "asset": "STORM_CLOUD",
+      "layer": "sky",
+      "position": [
+        145,
+        125,
+        18.36486073553374
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        1.2431104574275942
+      ],
+      "scale": [
+        1.6,
+        2,
+        1.3
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "LIGHTNING_VERTICAL_227",
+      "asset": "LIGHTNING_VERTICAL",
+      "layer": "sky",
+      "position": [
+        133,
+        112,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1,
+        2.1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 10
+    },
+    {
+      "id": "STORM_CLOUD_228",
+      "asset": "STORM_CLOUD",
+      "layer": "sky",
+      "position": [
+        161,
+        125,
+        20.44284269687251
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -6.454647110659851
+      ],
+      "scale": [
+        1.6,
+        2,
+        1.3
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "LIGHTNING_VERTICAL_229",
+      "asset": "LIGHTNING_VERTICAL",
+      "layer": "sky",
+      "position": [
+        147,
+        112,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1,
+        2.1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 12
+    },
+    {
+      "id": "STORM_CLOUD_230",
+      "asset": "STORM_CLOUD",
+      "layer": "sky",
+      "position": [
+        177,
+        125,
+        25.3468243695478
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -1.9126718326475416
+      ],
+      "scale": [
+        1.6,
+        2,
+        1.3
+      ],
+      "role": "decorativo"
+    },
+    {
+      "id": "LIGHTNING_VERTICAL_231",
+      "asset": "LIGHTNING_VERTICAL",
+      "layer": "sky",
+      "position": [
+        161,
+        112,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1,
+        2.1
+      ],
+      "role": "decorativo",
+      "electrical": true,
+      "phase": 14
+    }
+  ],
+  "gameplay": {
+    "spawn": [
+      -16,
+      0,
+      8
+    ],
+    "flight_plane_y": 0,
+    "suggested_altitude_range": [
+      3,
+      15
+    ],
+    "scroll_axis": "+X",
+    "preview_seconds": 10,
+    "preview_speed_m_s": 6,
+    "physics": "Colliders are guides/metadata; no playable game logic is implemented."
+  }
+}

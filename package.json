@@ -1,0 +1,19 @@
+{
+  "name": "rewind-the-ship",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "start": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node scripts/validate-math.mjs",
+    "test": "node scripts/test-sim.mjs"
+  },
+  "dependencies": {
+    "three": "^0.181.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

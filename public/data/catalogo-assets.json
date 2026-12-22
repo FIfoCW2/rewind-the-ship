@@ -1,0 +1,514 @@
+{
+  "schema_version": 1,
+  "units": "meters",
+  "module_length": 24,
+  "assets": [
+    {
+      "id": "DUNE_24_A",
+      "label": "Duna modular A",
+      "category": "Terreno",
+      "description": "Módulo 24 x 12 m; bordas em altura zero para repetição sem degrau.",
+      "triangles": 134,
+      "bounds": {
+        "min": [
+          -12.0,
+          -6.0,
+          -0.800000011920929
+        ],
+        "max": [
+          12.0,
+          6.0,
+          2.131701946258545
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda",
+      "sockets": {
+        "left": [
+          -12,
+          0,
+          0
+        ],
+        "right": [
+          12,
+          0,
+          0
+        ],
+        "front": [
+          0,
+          -6,
+          0
+        ],
+        "back": [
+          0,
+          6,
+          0
+        ]
+      }
+    },
+    {
+      "id": "DUNE_24_B",
+      "label": "Duna modular B",
+      "category": "Terreno",
+      "description": "Módulo 24 x 12 m; bordas em altura zero para repetição sem degrau.",
+      "triangles": 134,
+      "bounds": {
+        "min": [
+          -12.0,
+          -6.0,
+          -0.800000011920929
+        ],
+        "max": [
+          12.0,
+          6.0,
+          1.969651222229004
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda",
+      "sockets": {
+        "left": [
+          -12,
+          0,
+          0
+        ],
+        "right": [
+          12,
+          0,
+          0
+        ],
+        "front": [
+          0,
+          -6,
+          0
+        ],
+        "back": [
+          0,
+          6,
+          0
+        ]
+      }
+    },
+    {
+      "id": "DUNE_24_C",
+      "label": "Duna modular C",
+      "category": "Terreno",
+      "description": "Módulo 24 x 12 m; bordas em altura zero para repetição sem degrau.",
+      "triangles": 134,
+      "bounds": {
+        "min": [
+          -12.0,
+          -6.0,
+          -0.800000011920929
+        ],
+        "max": [
+          12.0,
+          6.0,
+          1.4726229906082153
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda",
+      "sockets": {
+        "left": [
+          -12,
+          0,
+          0
+        ],
+        "right": [
+          12,
+          0,
+          0
+        ],
+        "front": [
+          0,
+          -6,
+          0
+        ],
+        "back": [
+          0,
+          6,
+          0
+        ]
+      }
+    },
+    {
+      "id": "DUNE_RIDGE_24",
+      "label": "Crista de duna",
+      "category": "Terreno",
+      "description": "Duna alta e alongada para recortes de silhueta.",
+      "triangles": 134,
+      "bounds": {
+        "min": [
+          -12.0,
+          -5.0,
+          -0.800000011920929
+        ],
+        "max": [
+          12.0,
+          5.0,
+          3.136974573135376
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "MESA_FAR_24",
+      "label": "Platô distante",
+      "category": "Terreno",
+      "description": "Maciço facetado para a camada de fundo.",
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -7.099393844604492,
+          -6.129436492919922,
+          0.0
+        ],
+        "max": [
+          7.1650238037109375,
+          7.499248027801514,
+          9.0
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "HORIZON_48",
+      "label": "Cadeia de montanhas",
+      "category": "Terreno",
+      "description": "Linha de montanhas de 48 m com profundidade real.",
+      "triangles": 48,
+      "bounds": {
+        "min": [
+          -24.0,
+          -6.0,
+          0.0
+        ],
+        "max": [
+          24.0,
+          6.0,
+          13.0
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "BASALT_SMALL",
+      "label": "Pilar de basalto pequeno",
+      "category": "Rochas",
+      "description": "Pilar pentagonal de 4 metros.",
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -1.0057474374771118,
+          -0.8683368563652039,
+          0.0
+        ],
+        "max": [
+          1.0150450468063354,
+          1.0623935461044312,
+          4.0
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "BASALT_LARGE",
+      "label": "Pilar de basalto grande",
+      "category": "Rochas",
+      "description": "Pilar pentagonal de 9 metros.",
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -1.893171787261963,
+          -1.6345164775848389,
+          0.0
+        ],
+        "max": [
+          1.9106730222702026,
+          1.9997994899749756,
+          9.0
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "BASALT_ARCH",
+      "label": "Arco de pedra",
+      "category": "Rochas",
+      "description": "Arco 8 x 8 m com passagem central e espessura de 2,8 m.",
+      "triangles": 64,
+      "bounds": {
+        "min": [
+          -4.0,
+          -1.399999976158142,
+          0.0
+        ],
+        "max": [
+          4.400000095367432,
+          1.399999976158142,
+          8.399999618530273
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "BASALT_FRAGMENT",
+      "label": "Fragmento rochoso",
+      "category": "Rochas",
+      "description": "Pedra de 20 faces para variações de escala e rotação.",
+      "triangles": 20,
+      "bounds": {
+        "min": [
+          -1.6099649667739868,
+          -1.0207680463790894,
+          -0.5
+        ],
+        "max": [
+          1.6099649667739868,
+          1.0207680463790894,
+          1.7000000476837158
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "CRYSTAL_SINGLE",
+      "label": "Cristal individual",
+      "category": "Cristais",
+      "description": "Prisma de cinco lados com inclusões de âmbar.",
+      "triangles": 52,
+      "bounds": {
+        "min": [
+          -0.5651133060455322,
+          -0.8083980679512024,
+          0.0
+        ],
+        "max": [
+          1.1779999732971191,
+          0.8083980679512024,
+          4.300000190734863
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_3",
+      "label": "Agrupamento com 3 cristais",
+      "category": "Cristais",
+      "description": "Três prismas facetados sobre uma base de basalto.",
+      "triangles": 176,
+      "bounds": {
+        "min": [
+          -1.788849949836731,
+          -1.0207680463790894,
+          -0.30000001192092896
+        ],
+        "max": [
+          1.788849949836731,
+          1.0207680463790894,
+          4.900000095367432
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "CRYSTAL_CLUSTER_5",
+      "label": "Agrupamento com 5 cristais",
+      "category": "Cristais",
+      "description": "Conjunto maior para primeiro plano e pontos de interesse.",
+      "triangles": 280,
+      "bounds": {
+        "min": [
+          -2.504390001296997,
+          -1.361024022102356,
+          -0.4000000059604645
+        ],
+        "max": [
+          2.6760001182556152,
+          1.361024022102356,
+          6.900000095367432
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "AMBER_POOL",
+      "label": "Poça de âmbar luminoso",
+      "category": "Energia",
+      "description": "Poça de doze lados para sinalizar refúgios e recarga.",
+      "triangles": 32,
+      "bounds": {
+        "min": [
+          -2.236062526702881,
+          -1.1908960342407227,
+          -0.5399999618530273
+        ],
+        "max": [
+          2.236062526702881,
+          1.1908960342407227,
+          0.04500000178813934
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "CONDUCTOR_PYLON",
+      "label": "Torre condutora",
+      "category": "Energia",
+      "description": "Torre de 8,5 m com bifurcação e indicador de âmbar.",
+      "triangles": 96,
+      "bounds": {
+        "min": [
+          -1.4927337169647217,
+          -0.8683368563652039,
+          0.0
+        ],
+        "max": [
+          1.4927337169647217,
+          1.0623935461044312,
+          9.114538192749023
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "ELECTRIC_ARC_12",
+      "label": "Arco elétrico horizontal",
+      "category": "Energia",
+      "description": "Descarga modular de 12 metros entre duas torres.",
+      "triangles": 80,
+      "bounds": {
+        "min": [
+          -0.012117904610931873,
+          -0.03500000014901161,
+          -0.551174521446228
+        ],
+        "max": [
+          12.012182235717773,
+          0.017500000074505806,
+          0.5567615628242493
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "LIGHTNING_VERTICAL",
+      "label": "Descarga vertical",
+      "category": "Energia",
+      "description": "Raio facetado de 10 metros para a tempestade distante.",
+      "triangles": 56,
+      "bounds": {
+        "min": [
+          -4.04018497467041,
+          -0.054999999701976776,
+          -0.02557213045656681
+        ],
+        "max": [
+          0.03841019421815872,
+          0.054999999701976776,
+          10.028167724609375
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "MONOLITH_TILTED",
+      "label": "Monólito inclinado gigante",
+      "category": "Monumentos",
+      "description": "Marco visual oblíquo com 32 metros e fraturas luminosas.",
+      "triangles": 56,
+      "bounds": {
+        "min": [
+          -16.0,
+          -4.065000057220459,
+          0.0
+        ],
+        "max": [
+          16.0,
+          4.0,
+          18.0
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "MONOLITH_FRAGMENT",
+      "label": "Fragmento de monólito",
+      "category": "Monumentos",
+      "description": "Fragmento oblíquo para repetir a linguagem do marco central.",
+      "triangles": 20,
+      "bounds": {
+        "min": [
+          -3.0,
+          -1.100000023841858,
+          0.0
+        ],
+        "max": [
+          3.5999999046325684,
+          1.100000023841858,
+          5.800000190734863
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "STORM_CLOUD",
+      "label": "Nuvem de tempestade facetada",
+      "category": "Atmosfera",
+      "description": "Volume de nuvem composto por três massas de baixa resolução.",
+      "triangles": 60,
+      "bounds": {
+        "min": [
+          -10.36655044555664,
+          -2.551919937133789,
+          -1.0
+        ],
+        "max": [
+          10.472125053405762,
+          4.402560234069824,
+          7.0
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "MOON_LARGE",
+      "label": "Lua grande",
+      "category": "Atmosfera",
+      "description": "Esfera de 80 faces com variação de cor por faceta.",
+      "triangles": 80,
+      "bounds": {
+        "min": [
+          -0.9510578513145447,
+          -0.9999999403953552,
+          -1.0
+        ],
+        "max": [
+          0.9510578513145447,
+          0.9999999403953552,
+          1.0
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    },
+    {
+      "id": "MOON_SMALL",
+      "label": "Lua pequena",
+      "category": "Atmosfera",
+      "description": "Esfera de 20 faces para a segunda lua.",
+      "triangles": 20,
+      "bounds": {
+        "min": [
+          -0.8944249749183655,
+          -0.8506399989128113,
+          -1.0
+        ],
+        "max": [
+          0.8944249749183655,
+          0.8506399989128113,
+          1.0
+        ]
+      },
+      "origin": "base central; luas no centro; arco elétrico na ponta esquerda"
+    }
+  ],
+  "unique_triangles": 1784
+}

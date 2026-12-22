@@ -1,0 +1,638 @@
+{
+  "version": 1,
+  "asset": "libelula.obj",
+  "materials_file": "libelula.mtl",
+  "source": "libelula-low-poly-master.blend",
+  "units": "meters",
+  "axes": {
+    "forward": "+X",
+    "up": "+Y",
+    "left": "+Z"
+  },
+  "coordinate_conversion": "OBJ (x,y,z) = Blender (x,z-3.6,-y)",
+  "rest_pose": "Asas neutras; ampulheta vertical; aro 90% aplicado; jato com potencia 0.65. Transformacoes gravadas nos vertices OBJ.",
+  "nodes": [
+    {
+      "name": "Flight",
+      "parent": null,
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "meshes": [
+        "Hull"
+      ]
+    },
+    {
+      "name": "Wing_Front_L",
+      "parent": "Flight",
+      "pivot": [
+        0.6500001549720764,
+        0.40000009536743164,
+        0.6399999260902405
+      ],
+      "meshes": [
+        "Wing_Front_L"
+      ]
+    },
+    {
+      "name": "Wing_Front_R",
+      "parent": "Flight",
+      "pivot": [
+        0.6500001549720764,
+        0.40000009536743164,
+        -0.64000004529953
+      ],
+      "meshes": [
+        "Wing_Front_R"
+      ]
+    },
+    {
+      "name": "Wing_Rear_L",
+      "parent": "Flight",
+      "pivot": [
+        -0.3499997854232788,
+        0.40000057220458984,
+        0.6399999260902405
+      ],
+      "meshes": [
+        "Wing_Rear_L"
+      ]
+    },
+    {
+      "name": "Wing_Rear_R",
+      "parent": "Flight",
+      "pivot": [
+        -0.3499997854232788,
+        0.40000009536743164,
+        -0.6399999856948853
+      ],
+      "meshes": [
+        "Wing_Rear_R"
+      ]
+    },
+    {
+      "name": "Ring",
+      "parent": "Flight",
+      "pivot": [
+        3.8000001907348633,
+        -0.04999971389770508,
+        -4.9173820571013493e-08
+      ],
+      "meshes": [
+        "Front_Ring"
+      ]
+    },
+    {
+      "name": "Pulley_Master",
+      "parent": "Ring",
+      "pivot": [
+        3.368000030517578,
+        0.4180006980895996,
+        0.17099995911121368
+      ],
+      "meshes": [
+        "Pulley_Master"
+      ]
+    },
+    {
+      "name": "Pulley_Upper_R",
+      "parent": "Ring",
+      "pivot": [
+        4.232000350952148,
+        0.4180002212524414,
+        0.17099997401237488
+      ],
+      "meshes": [
+        "Pulley_Upper_R"
+      ]
+    },
+    {
+      "name": "Pulley_Lower_L",
+      "parent": "Ring",
+      "pivot": [
+        3.368000030517578,
+        -0.5179996490478516,
+        0.1709999144077301
+      ],
+      "meshes": [
+        "Pulley_Lower_L"
+      ]
+    },
+    {
+      "name": "Pulley_Lower_R",
+      "parent": "Ring",
+      "pivot": [
+        4.232000350952148,
+        -0.5179996490478516,
+        0.1709999293088913
+      ],
+      "meshes": [
+        "Pulley_Lower_R"
+      ]
+    },
+    {
+      "name": "Hourglass_Height",
+      "parent": "Ring",
+      "pivot": [
+        3.8000001907348633,
+        -0.04999947547912598,
+        -4.917383122915453e-08
+      ],
+      "meshes": [
+        "Hourglass_Carriage"
+      ]
+    },
+    {
+      "name": "Hourglass_Sway",
+      "parent": "Hourglass_Height",
+      "pivot": [
+        3.8000011444091797,
+        -0.04999876022338867,
+        -4.9173845440009245e-08
+      ],
+      "meshes": []
+    },
+    {
+      "name": "Hourglass_Flip",
+      "parent": "Hourglass_Sway",
+      "pivot": [
+        3.8000011444091797,
+        -0.04999876022338867,
+        -4.9173845440009245e-08
+      ],
+      "meshes": [
+        "Hourglass"
+      ]
+    },
+    {
+      "name": "Jet",
+      "parent": "Flight",
+      "pivot": [
+        -5.960000038146973,
+        0.0,
+        0.0
+      ],
+      "meshes": [
+        "Thruster_Jet"
+      ]
+    }
+  ],
+  "wings": [
+    {
+      "node": "Wing_Front_L",
+      "side_sign": -1,
+      "flap_axis": [
+        1,
+        0,
+        0
+      ],
+      "sweep_axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "node": "Wing_Front_R",
+      "side_sign": 1,
+      "flap_axis": [
+        1,
+        0,
+        0
+      ],
+      "sweep_axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "node": "Wing_Rear_L",
+      "side_sign": -1,
+      "flap_axis": [
+        1,
+        0,
+        0
+      ],
+      "sweep_axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "node": "Wing_Rear_R",
+      "side_sign": 1,
+      "flap_axis": [
+        1,
+        0,
+        0
+      ],
+      "sweep_axis": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "pulleys": [
+    "Pulley_Master",
+    "Pulley_Upper_R",
+    "Pulley_Lower_L",
+    "Pulley_Lower_R"
+  ],
+  "pulley_axis": [
+    0,
+    0,
+    -1
+  ],
+  "hourglass": {
+    "height_node": "Hourglass_Height",
+    "sway_node": "Hourglass_Sway",
+    "flip_node": "Hourglass_Flip",
+    "height_limit_m": 0.108,
+    "sway_limit_deg": 18,
+    "flip_axis": [
+      1,
+      0,
+      0
+    ]
+  },
+  "jet": {
+    "node": "Jet",
+    "rest_power": 0.65,
+    "range": [
+      0,
+      2
+    ]
+  },
+  "material_profiles": [
+    {
+      "name": "Mat_01",
+      "label": "LIB • Petroleo",
+      "color_linear": [
+        0.03500000014901161,
+        0.23499999940395355,
+        0.2150000035762787
+      ],
+      "metalness": 0.550000011920929,
+      "roughness": 0.3400000035762787,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_02",
+      "label": "LIB • Petroleo claro",
+      "color_linear": [
+        0.07500000298023224,
+        0.36000001430511475,
+        0.3100000023841858
+      ],
+      "metalness": 0.44999998807907104,
+      "roughness": 0.33000001311302185,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_03",
+      "label": "LIB • Mecanismos grafite",
+      "color_linear": [
+        0.017999999225139618,
+        0.029999999329447746,
+        0.03500000014901161
+      ],
+      "metalness": 0.6499999761581421,
+      "roughness": 0.3400000035762787,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_04",
+      "label": "LIB • Membrana jade",
+      "color_linear": [
+        0.2199999988079071,
+        0.5699999928474426,
+        0.4300000071525574
+      ],
+      "metalness": 0.11999999731779099,
+      "roughness": 0.36000001430511475,
+      "transmission": 0.07999999821186066,
+      "ior": 1.3600000143051147,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_05",
+      "label": "LIB • Membrana sombra",
+      "color_linear": [
+        0.11999999731779099,
+        0.4000000059604645,
+        0.3400000035762787
+      ],
+      "metalness": 0.11999999731779099,
+      "roughness": 0.36000001430511475,
+      "transmission": 0.07999999821186066,
+      "ior": 1.3600000143051147,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_06",
+      "label": "LIB • Cobre",
+      "color_linear": [
+        0.6200000047683716,
+        0.28999999165534973,
+        0.10499999672174454
+      ],
+      "metalness": 0.7200000286102295,
+      "roughness": 0.28999999165534973,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_07",
+      "label": "LIB • Energia ciano",
+      "color_linear": [
+        0.07000000029802322,
+        0.8199999928474426,
+        1.0
+      ],
+      "metalness": 0.15000000596046448,
+      "roughness": 0.23000000417232513,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "emissive_linear": [
+        0.07000000029802322,
+        0.8199999928474426,
+        1.0
+      ],
+      "emissiveIntensity": 3.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_08",
+      "label": "LIB • Nucleo do propulsor",
+      "color_linear": [
+        0.550000011920929,
+        0.9399999976158142,
+        1.0
+      ],
+      "metalness": 0.0,
+      "roughness": 0.20000000298023224,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "emissive_linear": [
+        0.550000011920929,
+        0.9399999976158142,
+        1.0
+      ],
+      "emissiveIntensity": 5.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_09",
+      "label": "LIB • Membrana clara",
+      "color_linear": [
+        0.3799999952316284,
+        0.7200000286102295,
+        0.5699999928474426
+      ],
+      "metalness": 0.07999999821186066,
+      "roughness": 0.36000001430511475,
+      "transmission": 0.07999999821186066,
+      "ior": 1.3600000143051147,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_10",
+      "label": "LIB • Petroleo escuro",
+      "color_linear": [
+        0.01600000075995922,
+        0.09000000357627869,
+        0.08500000089406967
+      ],
+      "metalness": 0.5,
+      "roughness": 0.4000000059604645,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_11",
+      "label": "LIB • Cobre iluminado",
+      "color_linear": [
+        0.8500000238418579,
+        0.49000000953674316,
+        0.2199999988079071
+      ],
+      "metalness": 0.6499999761581421,
+      "roughness": 0.25999999046325684,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_12",
+      "label": "LIB • Cabo de aco",
+      "color_linear": [
+        0.02500000037252903,
+        0.03500000014901161,
+        0.03700000047683716
+      ],
+      "metalness": 0.6000000238418579,
+      "roughness": 0.44999998807907104,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 1.0
+    },
+    {
+      "name": "Mat_13",
+      "label": "LIB • Vidro facetado",
+      "color_linear": [
+        0.7900000214576721,
+        0.9599999785423279,
+        0.9300000071525574
+      ],
+      "metalness": 0.0,
+      "roughness": 0.09000000357627869,
+      "transmission": 1.0,
+      "ior": 1.3600000143051147,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 0.23
+    },
+    {
+      "name": "Mat_14",
+      "label": "LIB • Areia dourada",
+      "color_linear": [
+        0.949999988079071,
+        0.49000000953674316,
+        0.07500000298023224
+      ],
+      "metalness": 0.11999999731779099,
+      "roughness": 0.5699999928474426,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "emissive_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "opacity": 1.0
+    }
+  ],
+  "parts": [
+    {
+      "name": "Hull",
+      "triangles": 1900,
+      "source_meshes": 79
+    },
+    {
+      "name": "Thruster_Jet",
+      "triangles": 64,
+      "source_meshes": 2
+    },
+    {
+      "name": "Wing_Front_L",
+      "triangles": 372,
+      "source_meshes": 18
+    },
+    {
+      "name": "Wing_Front_R",
+      "triangles": 372,
+      "source_meshes": 18
+    },
+    {
+      "name": "Wing_Rear_L",
+      "triangles": 372,
+      "source_meshes": 18
+    },
+    {
+      "name": "Wing_Rear_R",
+      "triangles": 372,
+      "source_meshes": 18
+    },
+    {
+      "name": "Front_Ring",
+      "triangles": 1008,
+      "source_meshes": 35
+    },
+    {
+      "name": "Pulley_Master",
+      "triangles": 384,
+      "source_meshes": 8
+    },
+    {
+      "name": "Pulley_Upper_R",
+      "triangles": 384,
+      "source_meshes": 8
+    },
+    {
+      "name": "Pulley_Lower_L",
+      "triangles": 384,
+      "source_meshes": 8
+    },
+    {
+      "name": "Pulley_Lower_R",
+      "triangles": 384,
+      "source_meshes": 8
+    },
+    {
+      "name": "Hourglass_Carriage",
+      "triangles": 136,
+      "source_meshes": 6
+    },
+    {
+      "name": "Hourglass",
+      "triangles": 872,
+      "source_meshes": 14
+    }
+  ],
+  "bounds": {
+    "min": [
+      -6.798499584197998,
+      -1.0174998044967651,
+      -5.310801029205322
+    ],
+    "max": [
+      4.767500400543213,
+      0.9175003170967102,
+      5.30705451965332
+    ]
+  },
+  "triangles": 7004,
+  "vertices": 3954,
+  "limitations": [
+    "OBJ nao armazena armature, animacao, drivers nem hierarquia de pivôs. O controlador JS reconstroi os pivôs usando este arquivo.",
+    "O cabo e a areia sao geometria visual, sem simulacao fisica."
+  ]
+}
