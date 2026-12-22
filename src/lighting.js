@@ -12,25 +12,26 @@ const RIM_NITS = 3.2;
 const SHIP_NITS = 7.5;
 const AMBER_CANDELA = 22;
 
-export function createLighting(scene) {
+export function createLighting(scene, level) {
   RectAreaLightUniformsLib.init();
 
-  const hemi = new THREE.HemisphereLight(0xffffff, 0xffffff, 0.16);
-  hemi.color.setRGB(0.22, 0.24, 0.48);
-  hemi.groundColor.setRGB(0.04, 0.025, 0.07);
+  const hemi = new THREE.HemisphereLight(level.fill, level.dark, level.ambient);
+
+
   hemi.name = 'Ceu • hemisfério';
   scene.add(hemi);
 
-  const ray = new THREE.Vector3(0.507, -0.814, -0.285).normalize();
+  const ray = new THREE.Vector3(-.7, -.55, -.4).normalize();
   const sun = new THREE.DirectionalLight(0xffffff, SUN_LUX);
   sun.name = 'Lua • luz principal';
-  sun.color.setRGB(0.6, 0.63, 1);
+  sun.color.set(level.key);
+  sun.intensity = level.id === 'temples' ? 2.1 : 3.1;
   sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048);
   sun.shadow.camera.near = 1;
   sun.shadow.camera.far = 220;
-  sun.shadow.camera.left = -55;
-  sun.shadow.camera.right = 55;
+  sun.shadow.camera.left = -45;
+  sun.shadow.camera.right = 45;
   sun.shadow.camera.top = 40;
   sun.shadow.camera.bottom = -20;
   sun.shadow.bias = -0.0004;
@@ -40,21 +41,22 @@ export function createLighting(scene) {
 
   const fill = new THREE.RectAreaLight(0xffffff, FILL_NITS, 35, 35);
   fill.name = 'Preenchimento azul';
-  fill.color.setRGB(0.42, 0.58, 1);
+  fill.color.set(level.fill);
   fill.position.set(0, 24, 28);
   fill.lookAt(0, 3, -6);
   scene.add(fill);
 
   const rim = new THREE.RectAreaLight(0xffffff, RIM_NITS, 30, 30);
   rim.name = 'Recorte violeta';
-  rim.color.setRGB(0.67, 0.43, 1);
+  rim.color.set(level.sun);
+  rim.intensity = 5;
   rim.position.set(15, 35, -20);
   rim.lookAt(0, 5, 0);
   scene.add(rim);
 
   const shipLight = new THREE.RectAreaLight(0xffffff, SHIP_NITS, 10, 10);
   shipLight.name = 'Nave • leitura da silhueta';
-  shipLight.color.setRGB(0.76, 0.85, 1);
+  shipLight.color.setRGB(.65, .86, 1);
   scene.add(shipLight);
 
   const amberX = [-19, -2, 18];

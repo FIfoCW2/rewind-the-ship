@@ -1,3 +1,4 @@
+import { compactMaterialGroups } from './optimize.js';
 import { MTLLoader } from 'three/addons/loaders/MTLLoader.js';
 import { OBJLoader } from 'three/addons/loaders/OBJLoader.js';
 import { createLibelulaController } from './libelula-controller.js';
@@ -21,6 +22,7 @@ export async function loadShip() {
   model.scale.setScalar(SHIP_SCALE);
   model.position.set(-16, SHIP_BASE_Y, 0);
   const controls = createLibelulaController(model, metadata);
+  compactMaterialGroups(model);
   const missing = metadata.parts.filter((part) => !model.getObjectByName(part.name));
   if (missing.length) {
     throw new Error(`Peças da nave ausentes após o rig: ${missing.map((part) => part.name).join(', ')}.`);

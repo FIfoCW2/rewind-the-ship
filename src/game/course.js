@@ -69,11 +69,11 @@ export function buildStaticHazards(layout) {
   return hazards;
 }
 
-export function createCourse(layout) {
+export function createCourse(layout, levelIndex = 0) {
   return {
-    seed: (layout.seed ?? 47) >>> 0,
-    hearts: HEARTS.map((heart) => ({ ...heart })),
-    emitters: EMITTERS.map((emitter) => ({ ...emitter })),
+    seed: ((layout.seed ?? 47) + levelIndex * 7919) >>> 0,
+    hearts: HEARTS.map((heart, i) => ({ ...heart, y: i === 0 ? heart.y : (levelIndex === 1 ? 18 - heart.y : levelIndex === 2 ? Math.min(13.5, heart.y + 1) : heart.y) })),
+    emitters: EMITTERS.map((emitter) => ({ ...emitter, y: levelIndex === 1 ? 18 - emitter.y : emitter.y, firstDelay: emitter.firstDelay + levelIndex * .2 })),
     events: EVENTS.map((event) => ({ ...event })),
     hazards: buildStaticHazards(layout),
     finishX: FINISH_X,

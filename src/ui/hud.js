@@ -47,11 +47,11 @@ function timecode(seconds) {
   return `${String(minutes).padStart(2, '0')}:${String(secs).padStart(2, '0')}:${String(frames).padStart(2, '0')}`;
 }
 
-export function createHud(stage, { config, state, actions, course }) {
+export function createHud(stage, { config, state, actions, course, level, levels }) {
   const hud = element('div', 'hud');
   hud.innerHTML = `
     <div class="hud-top">
-      <div class="hud-brand">REWIND THE SHIP</div>
+      <div class="hud-brand">REWIND THE SHIP <small>${level.name}</small></div>
       <div class="hud-stat"><span class="hud-label">Vida</span><span class="pips life-pips"></span></div>
       <div class="hud-stat"><span class="hud-label">Cargas</span><span class="pips charge-pips"></span></div>
       <div class="hud-stat"><span class="hud-label">Sonar</span><span class="sonar-meter" title="Sonar: Espaço ou toque rápido na tela">${SONAR}</span></div>
@@ -118,9 +118,10 @@ export function createHud(stage, { config, state, actions, course }) {
   // Telas
   const screens = {
     title: screen('title-screen', `
-      <p class="kicker">EXPEDIÇÃO 01 / NOITE DE VIDRO</p>
+      <p class="kicker">EXPEDIÇÃO 0${level.number} / ${level.name.toUpperCase()}</p>
       <h1 class="game-title"><span>REWIND</span><small>THE SHIP</small></h1>
-      <p class="lead">O deserto não perdoa.<br>O tempo dá uma segunda chance.</p>
+      <p class="lead">${level.line}<br>O tempo dá uma segunda chance.</p>
+      <nav class="level-select" aria-label="Escolher fase">${levels.map(item => `<button type="button" class="level-choice ${item.id === level.id ? 'chosen' : ''}" data-level="${item.id}" aria-pressed="${item.id === level.id}"><b>0${item.number}</b> ${item.name}</button>`).join('')}</nav>
       <button type="button" class="primary start-button">INICIAR EXPEDIÇÃO →</button>
       <ul class="howto">
         <li><kbd>W A S D</kbd> / setas · pilotar <span>✦</span> <kbd>Shift</kbd> · impulso</li>
@@ -135,6 +136,7 @@ export function createHud(stage, { config, state, actions, course }) {
       <p class="kicker">Fita parada</p>
       <h2>PAUSA</h2>
       <div class="screen-actions">
+        <button type="button" class="menu-button">Escolher fase</button>
         <button type="button" class="primary resume-button">Continuar</button>
         <button type="button" class="restart-button">Reiniciar partida</button>
       </div>
@@ -146,13 +148,16 @@ export function createHud(stage, { config, state, actions, course }) {
       <p class="lead end-reason"></p>
       <p class="end-stats"></p>
       <button type="button" class="primary restart-button">Jogar de novo</button>
+      <button type="button" class="menu-button">Escolher fase</button>
       <p class="hint">Enter também reinicia.</p>
     `),
     victory: screen('victory-screen', `
-      <p class="kicker">Noite de Vidro concluída</p>
-      <h2>PORTAL ALCANÇADO</h2>
+      <p class="kicker">${level.name} concluída</p>
+      <h2>${level.number === levels.length ? 'EXPEDIÇÃO CONCLUÍDA' : 'PORTAL ALCANÇADO'}</h2>
       <p class="lead end-stats"></p>
+      ${level.number < levels.length ? '<button type="button" class="primary next-level-button">Próxima fase →</button>' : ''}
       <button type="button" class="primary restart-button">Jogar de novo</button>
+      <button type="button" class="menu-button">Escolher fase</button>
       <p class="hint">Enter também reinicia.</p>
     `)
   };
@@ -166,7 +171,10 @@ export function createHud(stage, { config, state, actions, course }) {
     return wrap;
   }
 
+  for (const button of screens.title.querySelectorAll('[data-level]')) button.addEventListener('click', () => actions.selectLevel(button.dataset.level));
   for (const wrap of Object.values(screens)) {
+    wrap.querySelector('.next-level-button')?.addEventListener('click', () => actions.nextLevel());
+    wrap.querySelector('.menu-button')?.addEventListener('click', () => actions.menu());
     wrap.querySelector('.start-button')?.addEventListener('click', () => actions.start());
     wrap.querySelector('.resume-button')?.addEventListener('click', () => actions.resume());
     wrap.querySelectorAll('.restart-button').forEach((button) => button.addEventListener('click', () => actions.restart()));

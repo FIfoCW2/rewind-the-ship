@@ -1,6 +1,6 @@
 # Rewind the Ship
 
-Protótipo 2,5D em Three.js: nave libélula articulada, deserto Noite de Vidro, sonar, corações e rewind com estética VHS.
+Protótipo 2,5D em Three.js: nave libélula articulada, três mundos desérticos, sonar, corações e rewind com estética VHS.
 
 ## Jogar
 
@@ -22,4 +22,6 @@ O workflow GitHub Pages testa e compila a cada push em main. Configurar Pages pa
 
 ## Escopo desta versão
 
-Uma fase jogável, Noite de Vidro. As artes conceituais adicionais são referências para evolução dos ambientes, não fases já implementadas. A versão nativa ESP32-S3 do projeto ES5 permanece separada.
+Três fases selecionáveis: Mar de Dunas, Cânions de Cobre e Templos do Tempo. Ao vencer, Próxima fase continua a expedição. Cada fase começa com uma nova vida e zero cargas. Cenários 3D procedurais com ruínas, fissuras de energia e ampulheta monumental, geometria agrupada, partículas limitadas e apenas o mundo selecionado na memória. As posições de corações, emissores e o padrão aleatório variam por fase. O percurso base mantém os mesmos obstáculos estáticos. A versão nativa ESP32-S3 do projeto ES5 permanece separada.
+
+Diagnóstico opcional: `?stats=1` exibe FPS, chamadas de desenho e triângulos. Parâmetros `level=dunes`, `level=canyons`, `level=temples` e `quality=low|balanced|cinematic`. Os testes verificam a travessia dos três percursos e a preservação dos materiais e articulações após otimização.

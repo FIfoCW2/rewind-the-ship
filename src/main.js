@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import './style.css';
+import { createWorld, resolveLevel, LEVELS } from './worlds.js';
 import { assembleScenario } from './assembleScene.js';
 import { createCameraRig } from './cameraRig.js';
 import { createGameConfig } from './config.js';
@@ -27,6 +28,8 @@ import { createState, createUi } from './ui.js';
 
 const params = new URLSearchParams(location.search);
 const shot = params.has('shot');
+const level = resolveLevel(params.get('level'));
+document.title = `Rewind the Ship · ${level.name}`;
 const quality = ['low', 'balanced', 'cinematic'].includes(params.get('quality')) ? params.get('quality') : 'balanced';
 const qualitySettings = { low: { width: 960, shadow: 512 }, balanced: { width: 1440, shadow: 1024 }, cinematic: { width: 1920, shadow: 2048 } }[quality];
 document.documentElement.dataset.quality = quality;
@@ -75,6 +78,7 @@ const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, preser
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.AgXToneMapping ?? THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.02;
+renderer.info.autoReset = false;
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.setClearColor(0x070814, 1);
@@ -85,7 +89,7 @@ scene.background = new THREE.Color().setRGB(0.012, 0.014, 0.04);
 scene.fog = null;
 
 const { camera, update: updateCamera } = createCameraRig();
-const lights = createLighting(scene);
+const lights = createLighting(scene, level);
 lights.sun.shadow.mapSize.setScalar(qualitySettings.shadow);
 const pilotInput = createPilotInput();
 const audio = createAudio();
@@ -104,6 +108,10 @@ let knob;
 let session;
 let view;
 let course;
+let environment;
+const statsOutput = params.has('stats') ? document.createElement('output') : null;
+if (statsOutput) { statsOutput.className = 'render-stats'; statsOutput.setAttribute('aria-label', 'Desempenho'); stage.append(statsOutput); }
+let statsFrames = 0, statsSeconds = 0;
 let autopilot = null;
 
 function resize() {
@@ -127,6 +135,17 @@ function startRun() {
 
 const actions = {
   start: startRun,
+  selectLevel(id, play = false) {
+    const url = new URL(location.href);
+    url.searchParams.set('level', id);
+    if (play) url.searchParams.set('play', '1'); else url.searchParams.delete('play');
+    location.assign(url);
+  },
+  nextLevel() {
+    const next = LEVELS[level.number];
+    if (next) actions.selectLevel(next.id, true);
+  },
+  menu() { actions.selectLevel(level.id); },
   restart: startRun,
   togglePause() {
     if (state.mode === 'preview') {
@@ -396,15 +415,16 @@ function runPreview(realSeconds) {
 async function start() {
   report('Lendo layout e catálogo…', 0.04);
   const loaded = await loadScenario((message, ratio) => report(message, 0.08 + ratio * 0.7));
-  report('Montando as 216 instâncias…', 0.82);
-  scenario = assembleScenario(loaded.layout, loaded.templates, loaded.materials);
+  report(`Construindo ${level.name}…`, 0.82);
+  scenario = assembleScenario(loaded.layout, loaded.templates, loaded.materials, { hazardsOnly: true });
   scene.add(scenario.world);
+  environment = createWorld(scene, level, quality);
   report('Articulando a nave…', 0.9);
   ship = await loadShip();
   scene.add(ship.model);
   shipFx = createShipFx(ship);
 
-  course = createCourse(loaded.layout);
+  course = createCourse(loaded.layout, level.number - 1);
   session = createSession({ course, config });
   view = createGameplayView({ scene, course, config });
   view.root.visible = state.mode === 'game';
@@ -417,7 +437,7 @@ async function start() {
     onTick: () => audio.knobTick()
   });
   createTouchPad(stage, pilotInput);
-  hud = createHud(stage, { config, state, actions, course });
+  hud = createHud(stage, { config, state, actions, course, level, levels: LEVELS });
   hud.setSound(!audio.muted);
   if (shot) hud.hideAll();
 
@@ -430,12 +450,13 @@ async function start() {
   renderer.compile(scene, camera);
   renderer.render(scene, camera);
 
-  const counts = countGeometry(scenario.world);
+  const counts = countGeometry(scene);
   window.__ndv = {
     controls: ship.controls,
     ready: true,
     state,
     errors,
+    level: level.name,
     assets: loaded.templates.size,
     instances: scenario.instanceCount,
     electrical: scenario.electrical.length,
@@ -459,6 +480,17 @@ async function start() {
     view: () => view.counts(),
     ship: () => ({ x: ship.model.position.x, y: ship.model.position.y, visible: ship.model.visible }),
     start: startRun,
+  selectLevel(id, play = false) {
+    const url = new URL(location.href);
+    url.searchParams.set('level', id);
+    if (play) url.searchParams.set('play', '1'); else url.searchParams.delete('play');
+    location.assign(url);
+  },
+  nextLevel() {
+    const next = LEVELS[level.number];
+    if (next) actions.selectLevel(next.id, true);
+  },
+  menu() { actions.selectLevel(level.id); },
     rewind: (source = 'teste') => actions.rewind(source),
     sonar: (source = 'teste') => actions.sonar(source),
     input: () => pilotInput.intent(),
@@ -501,8 +533,15 @@ async function start() {
     view.root.visible = state.mode === 'game';
     if (state.mode === 'preview') runPreview(dt);
     else runGame(dt);
+    environment.update(state.mode === 'preview' ? state.time : session.display().time, state.mode === 'preview' ? ship.model.position.x - SHIP_ARM_X : session.display().scroll, state.effectsReduced);
     applyAmberLight(state.luzAmbar);
+    renderer.info.reset();
     vhs.render(dt, { reduced: state.effectsReduced });
+    statsFrames++; statsSeconds += dt;
+    if (statsOutput && statsSeconds >= 1) {
+      statsOutput.textContent = `${level.name} · ${Math.round(statsFrames / statsSeconds)} fps · ${renderer.info.render.calls} draws · ${renderer.info.render.triangles.toLocaleString('pt-BR')} tri · ${renderer.domElement.width}×${renderer.domElement.height} · ${quality}`;
+      statsFrames = 0; statsSeconds = 0;
+    }
     ui.paint();
     window.__ndv.ship = { x: ship.model.position.x, y: ship.model.position.y, z: ship.model.position.z };
     window.__ndv.cameraFov = camera.fov;
@@ -512,6 +551,7 @@ async function start() {
     window.__ndv.render = { calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality, width: renderer.domElement.width, height: renderer.domElement.height };
   }
 
+  if (params.get('play') === '1' && !shot) startRun();
   requestAnimationFrame(loop);
 }
 

@@ -692,3 +692,17 @@ body.reduced-effects .tape-indicator.rew.visible .tape-icon { animation: none; }
 .title-screen .check { font-size:.7em; }
 button:focus-visible, select:focus-visible { outline:2px solid #78e5ed; outline-offset:4px; }
 @media(max-width:700px) { .title-screen .screen-card { width:82%; margin-left:5%; } .title-screen .game-title{font-size:8cqw;} .title-screen .lead{margin:.7em 0;} .title-screen .howto{margin:.8em 0;line-height:1.4;} .title-screen .kicker{font-size:.6em;} .title-screen button.primary{font-size:.85em;padding:.7em 1.4em;} }
+
+.level-select { display:flex; gap:.5em; margin:1.1em 0; max-width:42em; }
+.screen .level-choice { border-radius:5px; border:1px solid #70808766; background:#08121cb0; text-align:left; padding:.65em .8em; font-size:.72em; line-height:1.4; flex:1; }
+.level-choice b{display:block; color:#74dbdf; font-family:var(--tape);font-size:.8em; letter-spacing:.2em;}
+.screen .level-choice.chosen { border-color:#eab378; background:#8a633942; }
+.title-screen .lead { margin:1.1em 0; }
+.title-screen .howto { margin:1.2em 0; }
+.hud-brand small{display:block;font-size:.65em;letter-spacing:.08em;opacity:.7;margin-top:.4em;}
+.victory-screen .next-level-button{display:block;margin:0 auto 1em;}
+@media(max-width:700px){ .level-select{margin:.6em 0;max-width:75%;} .screen .level-choice{font-size:.6em;padding:.4em;} .title-screen .lead{font-size:.8em;margin:.6em 0;} .title-screen .game-title{font-size:7cqw;} .title-screen .howto{font-size:.65em;margin:.7em 0;} .title-screen .screen-card{width:90%;} }
+
+body[data-phase='title'] .hud-top{opacity:0;pointer-events:none;}
+
+.render-stats{position:absolute;bottom:8px;left:10px;z-index:20;background:#050c17cf;color:#a9eff5;font:11px monospace;padding:6px;border-radius:4px;pointer-events:none;}

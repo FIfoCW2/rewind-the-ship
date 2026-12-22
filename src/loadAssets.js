@@ -1,3 +1,4 @@
+import { compactMaterialGroups } from './optimize.js';
 import * as THREE from 'three';
 import { MTLLoader } from 'three/addons/loaders/MTLLoader.js';
 import { OBJLoader } from 'three/addons/loaders/OBJLoader.js';
@@ -63,6 +64,7 @@ export async function loadScenario(onProgress) {
       node.receiveShadow = true;
       if (node.geometry && !node.geometry.getAttribute('normal')) node.geometry.computeVertexNormals();
     });
+    compactMaterialGroups(group);
     templates.set(id, group);
   }));
 

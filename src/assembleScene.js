@@ -12,7 +12,7 @@ function plane(name, vertices, material) {
   return mesh;
 }
 
-export function assembleScenario(layout, templates, materials) {
+export function assembleScenario(layout, templates, materials, { hazardsOnly = false } = {}) {
   const world = new THREE.Group();
   world.name = 'Cenario Blender Z-up';
   world.rotation.x = -Math.PI / 2;
@@ -39,6 +39,7 @@ export function assembleScenario(layout, templates, materials) {
   };
 
   for (const item of layout.instances) {
+    if (hazardsOnly && !item.collider) continue;
     const source = templates.get(item.asset);
     if (!source) throw new Error(`Instância ${item.id} aponta para o asset ausente ${item.asset}.`);
     const wrapper = new THREE.Group();
@@ -83,6 +84,8 @@ export function assembleScenario(layout, templates, materials) {
       colliders.add(box);
     }
   }
+
+  if (hazardsOnly) return { world, electrical, colliders, instanceCount: layout.instances.filter(item => item.collider).length };
 
   const sandMaterial = materials.get('NDV_MAT_01');
   if (!sandMaterial) throw new Error('Não encontrei NDV_MAT_01 (areia) para o solo de continuidade.');
