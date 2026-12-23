@@ -10,7 +10,7 @@ import { createAudio } from './fx/audio.js';
 import { createVhs } from './fx/vhs.js';
 import { createAutopilot } from './game/autopilot.js';
 import { shipShapes } from './game/collision.js';
-import { createCourse } from './game/course.js';
+import { createCourse, spaceLayout } from './game/course.js';
 import { createGameplayView } from './game/gameplayView.js';
 import { createSession } from './game/session.js';
 import { FLAP_RATE, shipX, shipY } from './game/simulation.js';
@@ -421,7 +421,7 @@ async function start() {
   report('Lendo layout e catálogo…', 0.04);
   const loaded = await loadScenario((message, ratio) => report(message, 0.08 + ratio * 0.7));
   report(`Construindo ${level.name}…`, 0.82);
-  scenario = assembleScenario(loaded.layout, loaded.templates, loaded.materials, { hazardsOnly: true });
+  scenario = assembleScenario(spaceLayout(loaded.layout), loaded.templates, loaded.materials, { hazardsOnly: true });
   scene.add(scenario.world);
   environment = createWorld(scene, level, quality);
   report('Articulando a nave…', 0.9);

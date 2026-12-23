@@ -77,14 +77,14 @@ export function createWorld(scene, level, quality) {
   dunes(18, -15, -4, 1.4, 'sand', 5);
   dunes(-15, -62, -2, level.id === 'dunes' ? 5 : 2.5, 'sand', 2);
   dunes(-62, -240, 1, 9, 'far', 7);
-  for (let i = 0; i < 21; i++) {
+  for (let i = 0; i < 28; i++) {
     const x = -100 + i * 24;
     const h = 18 + hash(i + 90) * 27;
     add('pillar', 'far', x, h / 2 - 6, -175, 18 + hash(i) * 12, h, 15, 0, hash(i) * .7);
     add('pillar', 'far', x + 2, h - 4, -176, 9, h * .35, 10);
   }
   // Near silhouettes frame the bottom edge, never the flight lane.
-  for (let i = 0; i < 35; i++) {
+  for (let i = 0; i < 43; i++) {
     const x = -65 + i * 12;
     add('rock', 'dark', x, -5.4, 22, 5 + hash(i) * 5, 2.5 + hash(i + 4) * 2, 3, hash(i) * .8);
     if (i % 3 === 0) add('crystal', 'cyan', x + 2, -2.4, 16, .35, 1.3, .35, .3);
@@ -106,19 +106,19 @@ export function createWorld(scene, level, quality) {
   };
   const moving = [];
   if (level.id === 'dunes') {
-    for (const [x, z, r] of [[24, -65, 25], [164, -80, 31], [296, -61, 23]]) {
+    for (const [x, z, r] of [[24, -65, 25], [204, -80, 31], [386, -61, 23]]) {
       gate(x, 5, z, r);
       add('box', 'rock', x - r, -1, z, 11, 8, 10, -.14);
       add('rock', 'rock', x + r - 4, 1, z + 7, 9, 6, 9, .4);
     }
-    for (let i = 0; i < 18; i++) {
+    for (let i = 0; i < 21; i++) {
       const x = i * 24 - 48, z = -19 - hash(i) * 12;
       add('pillar', 'rock', x, 2, z, 1.8, 7, 2);
       add('box', 'cyan', x, 3.6, z + 1.7, .22, 3.4, .18);
       add('crystal', 'cyan', x, 5.6, z + 1.8, .46, 1, .4, Math.PI);
     }
   } else if (level.id === 'canyons') {
-    for (let i = 0; i < 14; i++) {
+    for (let i = 0; i < 17; i++) {
       const x = -65 + i * 31, h = 27 + hash(i + 52) * 23, z = -37 - (i % 3) * 12;
       add('pillar', 'rock', x, h / 2 - 7, z, 9 + hash(i) * 5, h, 10, 0, .17);
       add('rock', 'rock', x - 3, 2, z + 6, 13, 9, 9, .3);
@@ -137,7 +137,7 @@ export function createWorld(scene, level, quality) {
     }
     for (let i = 0; i < 5; i++) add('rock', 'dark', i * 93 - 45, 34, 5, 14, 7, 8, -.3);
   } else {
-    for (const x of [30, 180, 330]) {
+    for (const x of [30, 210, 390]) {
       const z = -67;
       for (let j = 0; j < 7; j++) {
         add('box', 'rock', x, j * 1.3 - 4, z + j * .45, 65 - j * 6, 1.3, 35 - j * 3);
@@ -166,7 +166,7 @@ export function createWorld(scene, level, quality) {
       }
       moving.push({ object: hourglass, base: 18, kind: 'hourglass', phase: x });
     }
-    for (let i = 0; i < 23; i++) {
+    for (let i = 0; i < 27; i++) {
       const x = -65 + i * 19, z = -20 - hash(i) * 22;
       add('box', 'rock', x, -1, z, 6, 3, 7);
       add('box', 'copper', x, 1, z, 2.3, .6, 2.3);

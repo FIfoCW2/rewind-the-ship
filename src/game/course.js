@@ -17,7 +17,22 @@ export const PROJECTILE_RADIUS = 0.32;
 export const ASTEROID_HIT_SCALE = 0.85;
 
 export const SPAWN_AHEAD = 38;
-export const FINISH_X = 236;
+export const SPACING = 1.5;
+const startX = -16;
+const stretch = x => startX + (x - startX) * SPACING;
+export const FINISH_X = stretch(236);
+
+// Translate each gate as a unit so the electric beam still meets both pylons.
+export function spaceLayout(layout) {
+  return { ...layout, instances: layout.instances.map(item => {
+    if (!item.collider) return item;
+    const beam = layout.instances.find(other => other.collider?.type === 'timed_hazard' &&
+      Math.abs(other.collider.center[0] - item.position[0]) <= other.collider.size[0] / 2);
+    const anchor = beam?.collider.center[0] ?? item.collider.center[0];
+    const shift = ([x,y,z]) => [x + stretch(anchor) - anchor,y,z];
+    return { ...item, position: shift(item.position), collider: { ...item.collider, center: shift(item.collider.center) } };
+  }) };
+}
 
 const HEARTS = [
   { id: 'H1', x: 4, y: 8.3 },
@@ -72,10 +87,10 @@ export function buildStaticHazards(layout) {
 export function createCourse(layout, levelIndex = 0) {
   return {
     seed: ((layout.seed ?? 47) + levelIndex * 7919) >>> 0,
-    hearts: HEARTS.map((heart, i) => ({ ...heart, y: i === 0 ? heart.y : (levelIndex === 1 ? 18 - heart.y : levelIndex === 2 ? Math.min(13.5, heart.y + 1) : heart.y) })),
-    emitters: EMITTERS.map((emitter) => ({ ...emitter, y: levelIndex === 1 ? 18 - emitter.y : emitter.y, firstDelay: emitter.firstDelay + levelIndex * .2 })),
-    events: EVENTS.map((event) => ({ ...event })),
-    hazards: buildStaticHazards(layout),
+    hearts: HEARTS.map((heart, i) => ({ ...heart, x: stretch(heart.x), y: i === 0 ? heart.y : (levelIndex === 1 ? 18 - heart.y : levelIndex === 2 ? Math.min(13.5, heart.y + 1) : heart.y) })),
+    emitters: EMITTERS.map((emitter) => ({ ...emitter, x: stretch(emitter.x), speed: emitter.speed * 2, y: levelIndex === 1 ? 18 - emitter.y : emitter.y, firstDelay: emitter.firstDelay + levelIndex * .2 })),
+    events: EVENTS.map((event) => ({ ...event, at: event.at * SPACING })),
+    hazards: buildStaticHazards(spaceLayout(layout)),
     finishX: FINISH_X,
     portal: { x: FINISH_X + 4, y: 9.5, radius: 4.6 }
   };

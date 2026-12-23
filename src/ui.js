@@ -23,7 +23,7 @@ export function createState() {
     time: 0,
     animar: 1,
     percurso: 0,
-    velocidade: 6,
+    velocidade: 12,
     altitude: 0,
     batimento: 18,
     tempestade: 0.8,
@@ -165,10 +165,10 @@ export function createUi(state, config, actions) {
     ['Cargas máximas', 'maxCharges', 1, 5, 1, (v) => v.toFixed(0)],
     ['Cargas iniciais (próxima partida)', 'startCharges', 0, 5, 1, (v) => v.toFixed(0)],
     ['Limiar do knob (°)', 'knobThresholdDegrees', 45, 360, 5, (v) => v.toFixed(0)],
-    ['Avanço do percurso (m/s)', 'scrollSpeed', 2, 12, 0.5, (v) => v.toFixed(1)],
+    ['Avanço do percurso (m/s)', 'scrollSpeed', 2, 24, 0.5, (v) => v.toFixed(1)],
     ['Aceleração ao segurar (×)', 'boostMultiplier', 1, 3, 0.05, (v) => v.toFixed(2)],
     ['Toque vira segurar após (s)', 'boostHoldSeconds', 0.1, 0.6, 0.01, (v) => v.toFixed(2)],
-    ['Velocidade da nave (m/s)', 'pilotSpeed', 3, 12, 0.5, (v) => v.toFixed(1)]
+    ['Velocidade da nave (m/s)', 'pilotSpeed', 3, 24, 0.5, (v) => v.toFixed(1)]
   ];
   for (const [label, key, min, max, step, format] of tuning) {
     rewind.append(slider(label, config, key, min, max, step, format).wrap);

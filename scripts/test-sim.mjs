@@ -208,7 +208,7 @@ let impactTime = 0;
 
 // 13. Capacidade do histórico.
 {
-  const { session } = newGame({ startCharges: 3 });
+  const { session } = newGame({ lives: 99 });
   run(session, { seconds: 9, input: { x: 0, y: 1 }, until: (s) => s.phase !== 'playing' });
   check('Histórico guarda pelo menos 6 s', session.summary().history.seconds >= 6, `${session.summary().history.seconds} s`);
 }
@@ -316,7 +316,7 @@ let impactTime = 0;
 {
   const { session, config } = newGame({ startCharges: 1, rewindBackSeconds: 1.5 });
   run(session, { seconds: 1 });
-  session.debug.spawnAsteroid({ dx: 20, dy: 0, speed: 0 });
+  session.debug.spawnAsteroid({ dx: 34, dy: 0, speed: 0 });
   const id = session.sim.asteroids.at(-1).id;
   run(session, { seconds: 2.2 });
   session.requestSonar('teste');
