@@ -244,7 +244,7 @@ export function createKnob(stage, { thresholdDegrees, onRewind, onTick }) {
     root.classList.toggle('rewinding', mode.rewinding);
     root.classList.toggle('empty', mode.playing && mode.charges <= 0 && !mode.rewinding);
     root.classList.toggle('idle', !mode.playing);
-    text.textContent = mode.rewinding ? 'REW' : mode.ready ? 'GIRE' : 'REWIND';
+    text.textContent = mode.rewinding ? 'REW' : mode.ready ? 'GIRE PARA VOLTAR' : mode.playing && mode.charges <= 0 ? 'SEM CARGA' : 'REWIND';
     paintLeds(maxCharges, mode.charges);
     if (mode.rewinding) {
       angle -= 720 * dt;

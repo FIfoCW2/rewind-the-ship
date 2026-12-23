@@ -706,3 +706,18 @@ button:focus-visible, select:focus-visible { outline:2px solid #78e5ed; outline-
 body[data-phase='title'] .hud-top{opacity:0;pointer-events:none;}
 
 .render-stats{position:absolute;bottom:8px;left:10px;z-index:20;background:#050c17cf;color:#a9eff5;font:11px monospace;padding:6px;border-radius:4px;pointer-events:none;}
+
+/* Recovery: foreground dial, then an unobstructed close-up of the ship rig. */
+.time-veil { position:absolute; inset:0; pointer-events:none; z-index:2; opacity:0; background:radial-gradient(ellipse at 50% 50%,rgba(0,3,10,.04) 7%,rgba(0,3,10,.48) 35%,#02040c 75%); }
+.time-caption { position:absolute; z-index:4; bottom:9%; width:100%; text-align:center; color:#ffdda2; text-shadow:0 0 16px #ee9c36; font:600 clamp(10px,1.3cqw,17px) var(--tape); letter-spacing:.24em; pointer-events:none; opacity:0; }
+body[data-phase='impact'] .knob { left:50%; top:57%; right:auto; bottom:auto; width:clamp(100px,21cqw,260px); transform:translate(-50%,-50%); z-index:5; opacity:1; filter:drop-shadow(0 0 30px #4ae5e936); }
+body[data-phase='impact'] .impact-prompt { top:20%; min-width:0; width:60%; font-size:clamp(9px,1.15cqw,15px); }
+body[data-phase='impact'] .knob-caption { top:104%; font-size:clamp(10px,1.3cqw,17px); }
+body[data-phase='impact'] .knob-leds { bottom:-28%; }
+body[data-phase='impact'] .hud-top, .time-closeup .hud-top, .time-closeup .touch-pad { opacity:.18; pointer-events:none; }
+body[data-phase='winding'] .knob { opacity:0; pointer-events:none; }
+.time-closeup .toast { opacity:0 !important; }
+body[data-phase='rewinding'] .knob { opacity:.4; pointer-events:none; }
+body[data-phase='impact'] .touch-pad { opacity:.1; pointer-events:none; }
+body.shot .time-veil, body.shot .time-caption { display:none; }
+body[data-phase='impact'] .toast { opacity:0 !important; }

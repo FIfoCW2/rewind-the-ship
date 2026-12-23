@@ -15,7 +15,7 @@ export const REWIND_DEFAULTS = Object.freeze({
   rewindBackSeconds: 3,
   minRewindBackSeconds: 0.5,
   rewindPlaybackSeconds: 1,
-  rewindWindupSeconds: 1,
+  rewindWindupSeconds: 1.8,
   protectionSeconds: 1,
   impactBeatSeconds: 1.1,
   knobThresholdDegrees: 120,

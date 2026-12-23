@@ -86,3 +86,14 @@ function spinSession(fps) {
 const spinAngles = [30, 60, 120].map(spinSession);
 assert.ok(Math.max(...spinAngles) - Math.min(...spinAngles) < 1e-6, 'roll is frame-rate independent');
 console.log('PASS roll: 360° on press, no repeat/immunity, bank, rewind restore, identical at 30/60/120 fps');
+
+const { cinematicFrame } = await import('../src/rewindCinematic.js');
+assert.equal(cinematicFrame('winding', 0).focus, 0);
+assert.equal(cinematicFrame('winding', .3).focus, 1);
+assert.equal(cinematicFrame('winding', .3).spin, 0, 'zoom arrives before spin');
+assert.equal(cinematicFrame('winding', 1).spin, 1);
+assert.deepEqual(cinematicFrame('winding', 1), cinematicFrame('rewinding', 0), 'continuous camera, glow and dim at playback transition');
+assert.equal(cinematicFrame('rewinding', 1).focus, 0);
+assert.equal(cinematicFrame('playing').dim, 0);
+assert.ok(cinematicFrame('winding', .5, true).dim < cinematicFrame('winding', .5).dim);
+console.log('PASS cinematic: zoom before spin, continuous playback transition, clean return and reduced effects');

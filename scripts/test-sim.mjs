@@ -87,7 +87,7 @@ let impactTime = 0;
   let started = null;
   run(session, { seconds: config.rewindWindupSeconds, until: (s) => s.phase === 'rewinding', onEvent: (event) => event.type === 'rewind-start' && (started = event) });
   const windup = session.realTime - windupStart;
-  check('A reprodução do rewind começa depois do giro de 1 s', Boolean(started) && Math.abs(windup - config.rewindWindupSeconds) < 0.02, `giro ${windup.toFixed(3)} s`);
+  check('A reprodução do rewind começa após a sequência da ampulheta', Boolean(started) && Math.abs(windup - config.rewindWindupSeconds) < 0.02, `giro ${windup.toFixed(3)} s`);
   check('Pedidos durante a reprodução também são recusados', session.requestRewind('knob') === false && session.ledger.consumed.length === 1);
   run(session, { seconds: config.rewindPlaybackSeconds + 0.1, until: (s) => s.phase === 'playing' });
   const back = impactTime - session.sim.time;
@@ -224,7 +224,9 @@ let impactTime = 0;
   check('Snapshot restaura o estado exato', JSON.stringify(snapshotSim(session.sim)) === json);
 }
 
-// 15. Mesmo resultado a 30, 60 e 120 fps.
+// 15. Compare the same terminal milestone across render rates. An automatic
+// button press is sampled at frame end, so equal wall time can differ by up to
+// one render frame per collision; the fixed-step trajectory must still match.
 {
   const pattern = (sim) => ({ x: Math.sin(sim.time * 0.9) * 0.4, y: Math.sin(sim.time * 1.7) });
   const finals = [30, 60, 120].map((fps) => {
@@ -232,15 +234,15 @@ let impactTime = 0;
     const log = [];
     run(session, {
       fps,
-      seconds: 24,
+      seconds: 35,
       input: pattern,
       onEvent: (event) => {
         if (event.type === 'hit' || event.type === 'heart') log.push(`${event.type}:${event.id}@${session.sim.tick}`);
       },
-      until: (s) => s.phase === 'impact' && s.requestRewind('auto') && false
+      until: (s) => { if (s.phase === 'impact') s.requestRewind('auto'); return s.phase === 'gameover'; }
     });
     const s = session.sim;
-    return JSON.stringify({ tick: s.tick, x: s.ship.ox.toFixed(6), y: s.ship.oy.toFixed(6), asteroids: s.asteroids.length, rng: s.rng, log });
+    return JSON.stringify({ phase: session.phase, tick: s.tick, x: s.ship.ox.toFixed(6), y: s.ship.oy.toFixed(6), asteroids: s.asteroids.length, rng: s.rng, log });
   });
   check('Comportamento idêntico a 30, 60 e 120 fps', finals[0] === finals[1] && finals[1] === finals[2], finals[0].slice(0, 140));
 }
@@ -345,7 +347,7 @@ let impactTime = 0;
       onEvent: (event) => {
         if (event.type === 'rock' || event.type === 'sonar' || event.type === 'hit') log.push(`${event.type}:${event.id}`);
       },
-      until: (s) => s.phase === 'impact' && s.requestRewind('auto') && false
+      until: (s) => { if (s.phase === 'impact') s.requestRewind('auto'); return s.phase === 'gameover'; }
     });
     const s = session.sim;
     return JSON.stringify({

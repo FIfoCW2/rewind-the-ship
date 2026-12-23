@@ -1,3 +1,4 @@
+import { cinematicFrame } from './rewindCinematic.js';
 import * as THREE from 'three';
 import { SHIP_ARM_X, SHIP_BASE_Y } from './coordinates.js';
 import { glowSprite } from './fx/glow.js';
@@ -9,7 +10,7 @@ const HOURGLASS_GLOW = new THREE.Color('#ffb84a');
 /** Voltas extras da roldana no rewind. Inteiras, para não haver salto quando o efeito termina. */
 const REVERSE_TURNS = 3;
 /** Voltas da ampulheta no eixo do carrinho no giro que antecede o rewind. Inteiras mais meia: ela pousa invertida e main.js soma 180° quando o rewind começa. */
-const HOURGLASS_TURNS = 3.5;
+const HOURGLASS_TURNS = 1.5;
 const smooth = (t) => t * t * (3 - 2 * t);
 
 function wrapAngle(angle) {
@@ -109,7 +110,8 @@ export function applyGamePose(ship, fx, display, panel, cue) {
   const s = display.ship;
   const winding = cue.windup !== null;
   const rewinding = cue.rewind !== null;
-  const w = winding ? smooth(cue.windup) : 0;
+  const cinema = cinematicFrame(winding ? 'winding' : rewinding ? 'rewinding' : 'playing', winding ? cue.windup : cue.rewind || 0, panel.effectsReduced);
+  const w = winding ? cinema.spin : 0;
   const lift = winding ? Math.sin(cue.windup * Math.PI) : 0;
   const p = rewinding ? smooth(cue.rewind) : 0;
   const bell = rewinding ? Math.sin(cue.rewind * Math.PI) : 0;
@@ -122,10 +124,12 @@ export function applyGamePose(ship, fx, display, panel, cue) {
     diagonalDegrees: diagonal,
     fold: 0.3 * bell
   });
+  const rawRoll = (s.roll || 0) * (panel.effectsReduced ? .25 : 1) + (panel.effectsReduced ? 0 : s.spinAngle || 0);
+  const showcase = cinema.focus;
   ship.controls.setAttitude({
-    pitchDegrees: s.pitch + cue.shakePitch,
-    rollDegrees: (s.roll || 0) * (panel.effectsReduced ? .25 : 1) + (panel.effectsReduced ? 0 : s.spinAngle || 0),
-    yawDegrees: (s.yaw || 0) * (panel.effectsReduced ? .25 : 1)
+    pitchDegrees: (s.pitch + cue.shakePitch) * (1 - showcase),
+    rollDegrees: rawRoll + (Math.round(rawRoll / 360) * 360 - rawRoll) * showcase,
+    yawDegrees: (s.yaw || 0) * (panel.effectsReduced ? .25 : 1) * (1 - showcase)
   });
 
   const base = panel.pulleyAuto ? s.pulley : panel.pulleyAngle;
@@ -139,7 +143,7 @@ export function applyGamePose(ship, fx, display, panel, cue) {
   });
   ship.controls.setPropulsion(rewinding ? 0.2 : s.power * (panel.potencia / 0.65));
   fx.setRingGlow(cue.ringGlow);
-  fx.setHourglassGlow(winding ? 0.25 + 0.9 * cue.windup : rewinding ? (1 - cue.rewind) ** 2 : 0);
+  fx.setHourglassGlow(cinema.glow);
 
   ship.model.position.set(shipX(display) + cue.shakeX, shipY(display) + cue.shakeY, 0);
   const blinking = s.invuln > 0 && !rewinding && Math.floor(display.time * 14) % 2 === 0;

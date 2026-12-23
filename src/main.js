@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import './style.css';
+import { createRewindCinematic } from './rewindCinematic.js';
 import { createWorld, resolveLevel, LEVELS } from './worlds.js';
 import { assembleScenario } from './assembleScene.js';
 import { createCameraRig } from './cameraRig.js';
@@ -89,6 +90,7 @@ scene.background = new THREE.Color().setRGB(0.012, 0.014, 0.04);
 scene.fog = null;
 
 const { camera, update: updateCamera } = createCameraRig();
+const cinematic = createRewindCinematic(stage, camera);
 const lights = createLighting(scene, level);
 lights.sun.shadow.mapSize.setScalar(qualitySettings.shadow);
 const pilotInput = createPilotInput();
@@ -377,6 +379,7 @@ function runGame(realSeconds) {
   camera.position.x += cue.shakeX * 0.6;
   camera.position.y += cue.shakeY * 0.6;
   lights.update(display.scroll, state.luzAmbar, ship.model.position);
+  cinematic.update({ phase, progress: winding ? cue.windup : rewinding ? cue.rewind : 0, ship, reduced: state.effectsReduced });
 
   if (phase === 'impact' && impact.canRewind) {
     const second = Math.ceil(impact.remaining * 2);
@@ -409,6 +412,7 @@ function runPreview(realSeconds) {
   const travel = ship.model.position.x - SHIP_ARM_X;
   updateCamera(travel);
   lights.update(travel, state.luzAmbar);
+  cinematic.update({ phase: 'preview', progress: 0, ship, reduced: state.effectsReduced });
   knob.setMode({ ready: false, rewinding: false, charges: 0, playing: false }, config.maxCharges);
   hud.update(session, null, { rewindProgress: null });
 }

@@ -27,3 +27,5 @@ Três fases selecionáveis: Mar de Dunas, Cânions de Cobre e Templos do Tempo. 
 Diagnóstico opcional: `?stats=1` exibe FPS, chamadas de desenho e triângulos. Parâmetros `level=dunes`, `level=canyons`, `level=temples` e `quality=low|balanced|cinematic`. Os testes verificam a travessia dos três percursos e a preservação dos materiais e articulações após otimização.
 
 A Libélula inclina e gira suavemente nas manobras. O giro de 360° dura 0,85 s, tem intervalo de 1,3 s e fica registrado nos snapshots: o rewind reproduz a rotação ao contrário. Efeitos reduzidos desativa o giro completo e diminui a inclinação.
+
+Ao sofrer impacto, o knob aparece no centro da tela. Ao girá-lo (ou usar R), a câmera aproxima da ampulheta real da nave, escurece o entorno, acompanha sua inversão luminosa e inicia o VHS/rewind. O enquadramento retorna suavemente ao voo. A sequência dura 1,8 s antes da reprodução do histórico; efeitos reduzidos usa aproximação menor.
