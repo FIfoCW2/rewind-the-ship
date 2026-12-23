@@ -274,7 +274,7 @@ let impactTime = 0;
   let pulse = null;
   const rocks = [];
   run(session, {
-    seconds: 0.6,
+    seconds: config.sonarCooldownSeconds * 0.5,
     onEvent: (event) => {
       if (event.type === 'sonar') pulse = event;
       if (event.type === 'rock') rocks.push(event.id);
@@ -299,7 +299,7 @@ let impactTime = 0;
   run(session, { seconds: 1 });
   session.debug.spawnAsteroid({ dx: 2, dy: 9, speed: 0 });
   session.debug.spawnAsteroid({ dx: -16, dy: 0, speed: 0 });
-  session.debug.spawnProjectile({ dx: 8, dy: 0, speed: 0 });
+  session.debug.spawnProjectile({ dx: 16, dy: 0, speed: 0 });
   const asteroids = session.sim.asteroids.map((asteroid) => asteroid.id).join(',');
   const projectiles = session.sim.projectiles.map((projectile) => projectile.id).join(',');
   session.requestSonar('teste');
@@ -316,7 +316,7 @@ let impactTime = 0;
 {
   const { session, config } = newGame({ startCharges: 1, rewindBackSeconds: 1.5 });
   run(session, { seconds: 1 });
-  session.debug.spawnAsteroid({ dx: 34, dy: 0, speed: 0 });
+  session.debug.spawnAsteroid({ dx: 48, dy: 0, speed: 0 });
   const id = session.sim.asteroids.at(-1).id;
   run(session, { seconds: 2.2 });
   session.requestSonar('teste');

@@ -23,7 +23,7 @@ export function createState() {
     time: 0,
     animar: 1,
     percurso: 0,
-    velocidade: 12,
+    velocidade: 18,
     altitude: 0,
     batimento: 18,
     tempestade: 0.8,
@@ -179,7 +179,7 @@ export function createUi(state, config, actions) {
   const sonarTuning = [
     ['Recarga (s)', 'sonarCooldownSeconds', 0.3, 4, 0.1, (v) => v.toFixed(1)],
     ['Alcance (m)', 'sonarRange', 6, 30, 0.5, (v) => v.toFixed(1)],
-    ['Velocidade do eco (m/s)', 'sonarSpeed', 10, 60, 1, (v) => v.toFixed(0)],
+    ['Velocidade do eco (m/s)', 'sonarSpeed', 10, 120, 1, (v) => v.toFixed(0)],
     ['Abertura para cada lado (°)', 'sonarConeDegrees', 10, 45, 1, (v) => v.toFixed(0)]
   ];
   for (const [label, key, min, max, step, format] of sonarTuning) {

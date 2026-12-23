@@ -411,7 +411,7 @@ export function createGameplayView({ scene, course, config }) {
     streak.z = -6 + Math.random() * 11;
     streak.length = 2.5 + Math.random() * 3.5;
     streak.width = 0.03 + Math.random() * 0.04;
-    streak.speed = 76 + Math.random() * 60;
+    streak.speed = 114 + Math.random() * 90;
   }
   const streaks = Array.from({ length: STREAKS }, (_, i) => {
     const streak = {};

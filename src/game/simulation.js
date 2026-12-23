@@ -125,7 +125,7 @@ export function stepSimulation(state, input, dt, ctx) {
   if (Math.abs(boostGoal - ship.boost) < 1e-4) ship.boost = boostGoal;
   state.scroll += config.scrollSpeed * (1 + (config.boostMultiplier - 1) * ship.boost) * dt;
 
-  const follow = 1 - Math.exp(-dt * 18);
+  const follow = 1 - Math.exp(-dt * 27);
   ship.vx += (intent.x * config.pilotSpeed - ship.vx) * follow;
   ship.vy += (intent.y * config.pilotSpeed - ship.vy) * follow;
   ship.ox += ship.vx * dt;
@@ -146,7 +146,7 @@ export function stepSimulation(state, input, dt, ctx) {
     ship.oy = maxOy;
     ship.vy = Math.min(0, ship.vy);
   }
-  const lean = 1 - Math.exp(-dt * 14);
+  const lean = 1 - Math.exp(-dt * 21);
   ship.ix += (intent.x - ship.ix) * lean;
   ship.iy += (intent.y - ship.iy) * lean;
   ship.pitch = ship.iy * 14;
@@ -170,7 +170,7 @@ export function stepSimulation(state, input, dt, ctx) {
   ship.power = 0.65 + 0.6 * Math.max(0, ship.ix) - 0.3 * Math.max(0, -ship.ix) + 0.15 * Math.abs(ship.iy) + 0.5 * ship.boost;
   // Roldana na taxa da prévia (0,045 rad por quadro, a 24 quadros/s). Asas e roldana moduladas pelo propulsor.
   ship.flap += dt * FLAP_RATE * (0.85 + 0.35 * ship.power);
-  ship.pulley += dt * 2.16 * (0.6 + 0.6 * ship.power);
+  ship.pulley += dt * 3.24 * (0.6 + 0.6 * ship.power);
   ship.sway += ((-ship.vy / config.pilotSpeed) * 12 - ship.sway) * lean;
   if (ship.invuln > 0) ship.invuln = Math.max(0, ship.invuln - dt);
 
@@ -246,8 +246,8 @@ function spawnAsteroid(state, { x, y, radius, speed, drift }) {
     id: state.nextId++,
     x,
     y,
-    vx: -2 * speed,
-    vy: 2 * drift,
+    vx: -3 * speed,
+    vy: 3 * drift,
     r: radius,
     rot: randomBetween(state, 0, Math.PI * 2),
     spin: randomBetween(state, -1.2, 1.2),

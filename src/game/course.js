@@ -17,7 +17,7 @@ export const PROJECTILE_RADIUS = 0.32;
 export const ASTEROID_HIT_SCALE = 0.85;
 
 export const SPAWN_AHEAD = 38;
-export const SPACING = 1.5;
+export const SPACING = 1.725;
 const startX = -16;
 const stretch = x => startX + (x - startX) * SPACING;
 export const FINISH_X = stretch(236);
@@ -88,8 +88,15 @@ export function createCourse(layout, levelIndex = 0) {
   return {
     seed: ((layout.seed ?? 47) + levelIndex * 7919) >>> 0,
     hearts: HEARTS.map((heart, i) => ({ ...heart, x: stretch(heart.x), y: i === 0 ? heart.y : (levelIndex === 1 ? 18 - heart.y : levelIndex === 2 ? Math.min(13.5, heart.y + 1) : heart.y) })),
-    emitters: EMITTERS.map((emitter) => ({ ...emitter, x: stretch(emitter.x), speed: emitter.speed * 2, y: levelIndex === 1 ? 18 - emitter.y : emitter.y, firstDelay: emitter.firstDelay + levelIndex * .2 })),
-    events: EVENTS.map((event) => ({ ...event, at: event.at * SPACING })),
+    emitters: EMITTERS.map((emitter) => ({ ...emitter, x: stretch(emitter.x), speed: emitter.speed * 3, interval: emitter.interval * (1 - .13 * levelIndex), y: levelIndex === 1 ? 18 - emitter.y : emitter.y, firstDelay: emitter.firstDelay - levelIndex * .06 })),
+    events: EVENTS.map(event => {
+      const scaled = { ...event, at: event.at * SPACING };
+      if (event.kind === 'wave') {
+        const tier = event.at < 120 ? 0 : event.at < 180 ? 1 : 2;
+        scaled.count = 1 + tier + levelIndex;
+      }
+      return scaled;
+    }),
     hazards: buildStaticHazards(spaceLayout(layout)),
     finishX: FINISH_X,
     portal: { x: FINISH_X + 4, y: 9.5, radius: 4.6 }
